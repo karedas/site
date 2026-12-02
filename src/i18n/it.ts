@@ -44,7 +44,7 @@ export const it: Copy = {
       { label: 'Lingue', value: 'IT · EN · DE in corso' },
     ],
     intro:
-      'Oltre 18 anni nello sviluppo di software per il web, soprattutto frontend: applicazioni, librerie condivise e strumenti per sviluppatori. Architettura, performance e integrazioni insieme ai team, dalle decisioni tecniche all’implementazione.',
+      'Oltre 18 anni nello sviluppo di software per il web. Mi occupo di architettura frontend, strumenti per sviluppatori e sviluppo di prodotto, con particolare attenzione alle piattaforme condivise e alla direzione tecnica dei team. Seguo il lavoro dalle decisioni di progettazione all’implementazione.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Scrivimi', cv: 'Scarica il CV' },
   },
 
@@ -186,11 +186,11 @@ export const it: Copy = {
       tags: ['React', 'TypeScript', 'Microfrontend', '16 progetti', '12+ team', 'Quality gates'],
       current: true,
       paragraphs: [
-        '<b>Piattaforma e governance.</b> Su Tosca Cloud ho lavorato alla monorepo React e TypeScript condivisa da 16 progetti e oltre 12 team. Con sviluppatori, engineering manager, principal engineer e referenti di prodotto definivo le soluzioni per le iniziative comuni.',
-        '<b>Sviluppo e manutenzione.</b> Ho sviluppato librerie, strumenti e configurazioni condivise, risolto problemi trasversali e affiancato i colleghi nelle migrazioni. Ho definito confini tra moduli e dipendenze, scritto ADR e automatizzato i controlli sulle regole della repository.',
-        '<b>Repository, pipeline e performance.</b> Ho amministrato la repository GitHub di Tosca Cloud e lavorato su GitHub Actions e Azure Pipelines per build, test e rilasci. Ho ottimizzato build e cache e modernizzato gli strumenti di sviluppo e test.',
-        '<b>Design system.</b> Ho collaborato con i designer sul sistema condiviso da Tosca Cloud e NeoLoad, creando l’infrastruttura per gli aggiornamenti. Ho concordato le migrazioni con i team e aggiornato anche direttamente componenti e temi per risolvere le incoerenze tra prodotti.',
-        '<b>AI nel lavoro di sviluppo.</b> Ho valutato gli assistenti su attività reali, curato istruzioni e contesto della repository e verificato le modifiche con review e test. Le feature di prodotto restavano di competenza dei rispettivi team, ai quali potevo contribuire.',
+        '<b>Piattaforma e direzione tecnica.</b> Su Tosca Cloud ho lavorato alla monorepo React e TypeScript condivisa da 16 progetti e oltre 12 team. Ho proposto cambiamenti architetturali con l’architetto del prodotto, definito standard e roadmap di migrazione, affiancato gli sviluppatori e tenuto presentazioni settimanali nei Frontend Tech Talk.',
+        '<b>Performance di build e runtime.</b> Ho progettato e implementato la migrazione da Webpack a Vite e da Jest a Vitest dei microfrontend, centralizzando strumenti e cache. Le build sono passate in media da circa 2–3 minuti a 25 secondi e le dimensioni complessive sono diminuite di oltre il 70%. Ho anche ottimizzato l’inizializzazione dei servizi e il caricamento degli asset.',
+        '<b>Architettura condivisa e design system.</b> Ho migrato 18 microfrontend a una nuova major del design system, introdotto la modalità scura, provider compatibili tra versioni dei temi e controlli automatici sulle deprecazioni. Ho sviluppato anche un client di autenticazione runtime condiviso, integrato in circa metà dei microfrontend.',
+        '<b>Sviluppo di prodotto.</b> Ho sviluppato da zero il frontend di API Playground con designer e sviluppatori backend, definendo requisiti dell’interfaccia e regole di validazione. Ho progettato e implementato autonomamente il frontend di API Connections in due settimane.',
+        '<b>Developer experience.</b> Ho progettato le pipeline CI/CD, introdotto merge queue, controlli automatici di qualità, dashboard dei deployment e generazione di codice. Ho introdotto pnpm su Tosca Cloud e integrato la code review assistita da AI con gli stessi criteri di verifica del resto del codice.',
       ],
     },
     {
