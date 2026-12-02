@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Sviluppo web, piattaforme frontend e strumenti per sviluppatori",
   "location": "Vienna, Austria | Remoto o ibrido",
-  "profile": "Sviluppo software per il web da oltre 18 anni. Mi occupo di architettura frontend, sviluppo di prodotto e strumenti condivisi tra team. Progetto e implemento soluzioni, definisco standard tecnici e aiuto gli sviluppatori a risolvere problemi trasversali.",
+  "profile": "Oltre 18 anni nello sviluppo di software per il web, tra architettura frontend, sviluppo di prodotto e strumenti condivisi tra team. Progettazione e implementazione di soluzioni, definizione di standard tecnici e supporto agli sviluppatori su problemi trasversali.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -19,11 +19,11 @@
         "Developer experience"
       ],
       "bullets": [
-        "Su Tosca Cloud ho definito standard e roadmap di migrazione per oltre 12 team con l’architetto del prodotto, revisionato modifiche trasversali e affiancato gli sviluppatori.",
-        "Ho progettato e implementato le migrazioni da Webpack a Vite e da Jest a Vitest: lo step di build in CI per microfrontend è passato da 2–3 minuti a circa 25 secondi; gli artefatti complessivi si sono ridotti di oltre il 70%.",
-        "Ho migrato 18 microfrontend a una nuova major del design system, introducendo modalità scura, provider compatibili e controlli automatici sulle deprecazioni.",
-        "Ho sviluppato API Playground da zero e consegnato API Connections in autonomia in due settimane. Ho sviluppato un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
-        "Ho progettato pipeline CI/CD, merge queue, quality gate e dashboard dei deployment. Ho introdotto pnpm e la code review assistita da AI."
+        "Definizione di standard e roadmap di migrazione per oltre 12 team su Tosca Cloud con l’architetto del prodotto, revisione di modifiche trasversali e affiancamento agli sviluppatori.",
+        "Progettazione e implementazione delle migrazioni da Webpack a Vite e da Jest a Vitest: lo step di build in CI per microfrontend è passato da 2–3 minuti a circa 25 secondi; gli artefatti complessivi si sono ridotti di oltre il 70%.",
+        "Migrazione di 18 microfrontend a una nuova major del design system, con modalità scura, provider compatibili e controlli automatici sulle deprecazioni.",
+        "Realizzazione di API Playground da zero e consegna di API Connections in autonomia in due settimane. Sviluppo di un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
+        "Progettazione di pipeline CI/CD, merge queue, quality gate e dashboard dei deployment. Introduzione di pnpm e della code review assistita da AI."
       ]
     },
     {
@@ -32,8 +32,8 @@
       "location": "Firenze, Italia",
       "dates": "2019 - 2023",
       "bullets": [
-        "Ho contribuito alla migrazione dal monolite PHP a Vue e poi React, integrando microservizi e il BFF Node.js/GraphQL.",
-        "Ho progettato e sviluppato Forestry da zero come unico frontend engineer, scegliendo architettura e tecnologie. Ho integrato GraphQL federato, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD."
+        "Contributo alla migrazione dal monolite PHP a Vue e poi React, con integrazione di microservizi e del BFF Node.js/GraphQL.",
+        "Progettazione e sviluppo di Forestry da zero come unico frontend engineer, con scelta di architettura e tecnologie. Integrazione di GraphQL federato, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD."
       ]
     },
     {
@@ -42,7 +42,7 @@
       "location": "Firenze, Italia",
       "dates": "2017 - 2019",
       "bullets": [
-        "Con la supervisione del technical lead ho proposto e implementato la modernizzazione dello storefront legacy ASP, PHP e jQuery con React e Webpack, introducendo Angular per il CMS interno."
+        "Modernizzazione dello storefront legacy ASP, PHP e jQuery con React e Webpack, proposta e implementata con la supervisione del technical lead. Introduzione di Angular per il CMS interno."
       ]
     },
     {
@@ -51,8 +51,8 @@
       "location": "Figline Valdarno, Italia",
       "dates": "2007 - 2017",
       "bullets": [
-        "Ho gestito autonomamente i progetti dei clienti, dai requisiti e dal design originale allo sviluppo e al rilascio.",
-        "Ho amministrato server web e di posta Linux e hosting di siti, sviluppato applicazioni frontend e backend e installato reti e firewall."
+        "Gestione autonoma dei progetti dei clienti, dai requisiti e dal design originale allo sviluppo e al rilascio.",
+        "Amministrazione di server web e di posta Linux e hosting di siti, sviluppo di applicazioni frontend e backend e installazione di reti e firewall."
       ]
     }
   ],
@@ -108,7 +108,7 @@
       "name": "Lumina",
       "url": "https://luminamud.com/",
       "label": "luminamud.com",
-      "body": "Gioco fantasy multiplayer testuale, in sviluppo. Curo design delle interfacce, backend Node.js/MongoDB, client React e infrastruttura Cloudflare."
+      "body": "Gioco fantasy multiplayer testuale, in sviluppo. Design delle interfacce, backend Node.js/MongoDB, client React e infrastruttura Cloudflare."
     },
     {
       "name": "Deepfield",

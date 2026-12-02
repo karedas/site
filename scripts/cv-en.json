@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Web development, frontend platforms and developer tools",
   "location": "Vienna, Austria | Remote or hybrid",
-  "profile": "I have been building web software for over 18 years. My work covers frontend architecture, product development and shared tooling across engineering teams. I design and implement solutions, define technical standards and help engineers resolve cross-team problems.",
+  "profile": "Over 18 years building web software, spanning frontend architecture, product development and shared tooling across engineering teams. Design and implementation of solutions, technical standards and support for engineers on cross-team problems.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -108,7 +108,7 @@
       "name": "Lumina",
       "url": "https://luminamud.com/",
       "label": "luminamud.com",
-      "body": "A multiplayer text-based fantasy game, in development. I work on interface design, the Node.js/MongoDB backend, React client and Cloudflare infrastructure."
+      "body": "A multiplayer text-based fantasy game, in development. Interface design, Node.js/MongoDB backend, React client and Cloudflare infrastructure."
     },
     {
       "name": "Deepfield",

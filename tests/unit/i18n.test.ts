@@ -194,7 +194,7 @@ describe('focus and personal projects', () => {
     expect(project?.label).toBe('Esperimento interrotto');
     expect(project?.url).toBeUndefined();
     expect(getCopy('it').projects.find((entry) => entry.name === 'Deepfield')?.detail).toContain(
-      'Ho interrotto',
+      'Sviluppo interrotto',
     );
     expect(getCopy('en').projects.find((entry) => entry.name === 'Deepfield')?.detail).toContain(
       'stopped',
