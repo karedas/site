@@ -43,7 +43,7 @@ export const en: Copy = {
       { label: 'Languages', value: 'IT · EN · DE in progress' },
     ],
     intro:
-      'Over 18 years building web software. I work on frontend architecture, developer tooling and product development, with a focus on shared platforms and technical direction across engineering teams. I stay hands-on, from design decisions to implementation.',
+      'Over 18 years building web software. I work on frontend architecture, developer tooling and product development, from design decisions to implementation, with a focus on shared platforms and technical direction across engineering teams.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Email me', cv: 'Download CV' },
   },
 
@@ -185,11 +185,11 @@ export const en: Copy = {
       tags: ['React', 'TypeScript', 'Micro-frontends', '16 projects', '12+ teams', 'Quality gates'],
       current: true,
       paragraphs: [
-        '<b>Platform and technical direction.</b> On Tosca Cloud, I worked on a React and TypeScript monorepo shared by 16 projects and over 12 teams. I proposed architectural changes for review by the product architect, defined shared standards and migration roadmaps, advised engineers daily and presented weekly Frontend Tech Talks.',
-        '<b>Build and runtime performance.</b> I designed and implemented the migration from Webpack to Vite and Jest to Vitest. The CI build step for each micro-frontend went from 2–3 minutes to about 25 seconds, and combined build artifacts shrank by over 70%. I also optimized service initialization and asset loading.',
-        '<b>Shared architecture and design systems.</b> I migrated all 18 micro-frontends to a new major design system release, adding dark mode, compatible theme providers and automated deprecation checks. I developed a shared runtime authentication client and integrated it into about half of the micro-frontends.',
-        '<b>Product development.</b> I built the API Playground frontend from scratch with designers and backend engineers, defining UI requirements and validation rules. I independently designed and implemented the API Connections frontend in two weeks.',
-        '<b>Developer experience.</b> I designed CI/CD workflows, merge queues and automated checks to reduce repetitive work for product teams, and built deployment dashboards and code generation tools. I introduced pnpm on Tosca Cloud and integrated AI-assisted code review.',
+        '<b>Platform and technical direction.</b> Proposed architectural changes for review by the product architect within a React and TypeScript monorepo shared by 16 projects and over 12 teams on Tosca Cloud. Defined shared standards and migration roadmaps, advised engineers daily and presented weekly Frontend Tech Talks.',
+        '<b>Build and runtime performance.</b> Designed and implemented the migrations from Webpack to Vite and Jest to Vitest. The CI build step for each micro-frontend went from 2–3 minutes to about 25 seconds, and combined build artifacts shrank by over 70%. Optimized service initialization and asset loading.',
+        '<b>Shared architecture and design systems.</b> Migrated all 18 micro-frontends to a new major design system release, adding dark mode, compatible theme providers and automated deprecation checks. Developed a shared runtime authentication client and integrated it into about half of the micro-frontends.',
+        '<b>Product development.</b> Built the API Playground frontend from scratch with designers and backend engineers, defining UI requirements and validation rules. Independently designed and implemented the API Connections frontend in two weeks.',
+        '<b>Developer experience.</b> Designed CI/CD workflows, merge queues and automated checks to reduce repetitive work for product teams. Built deployment dashboards and code generation tools, introduced pnpm on Tosca Cloud and integrated AI-assisted code review.',
       ],
     },
     {
@@ -200,9 +200,9 @@ export const en: Copy = {
       context: 'E-commerce platform for tree planting',
       tags: ['React', 'Vue', 'GraphQL', 'Storefront migration'],
       paragraphs: [
-        'I helped move the e-commerce storefront from a PHP monolith through Vue to React, integrating microservices and contributing to the Node.js/GraphQL BFF with backend engineers.',
-        'I developed customer-facing features and campaign pages with the design and design system teams.',
-        '<b>Forestry.</b> As the sole frontend engineer, I designed and built the core forestry management application in React, owning frontend architecture and technology choices. It integrated federated GraphQL APIs, GPS maps, Amazon S3 media, permissions and complex CRUD workflows for managing trees, species and planting locations.',
+        'Contributed to the migration of the e-commerce storefront from a PHP monolith through Vue to React, integrating microservices and working on the Node.js/GraphQL BFF with backend engineers.',
+        'Developed customer-facing features and campaign pages with the design and design system teams.',
+        '<b>Forestry.</b> Designed and built the core forestry management application in React as the sole frontend engineer, owning frontend architecture and technology choices. Integrated federated GraphQL APIs, GPS maps, Amazon S3 media, permissions and complex CRUD workflows for managing trees, species and planting locations.',
       ],
     },
     {
@@ -213,8 +213,8 @@ export const en: Copy = {
       context: 'Luxury e-commerce',
       tags: ['React', 'Webpack', 'E-commerce', 'CMS'],
       paragraphs: [
-        'Under the guidance of the technical lead, I proposed and implemented the incremental modernization of a legacy ASP, PHP and jQuery storefront with React and Webpack, introducing Angular for the internal CMS.',
-        'I continued delivering features throughout the migration, keeping the live e-commerce platform operational.',
+        'Under the guidance of the technical lead, proposed and implemented the incremental modernization of a legacy ASP, PHP and jQuery storefront with React and Webpack, introducing Angular for the internal CMS.',
+        'Continued delivering features throughout the migration, keeping the live e-commerce platform operational.',
       ],
     },
     {
@@ -225,8 +225,8 @@ export const en: Copy = {
       context: 'Web agency and IT services',
       tags: ['Design', 'Web', 'Backend', 'Infrastructure'],
       paragraphs: [
-        'I independently managed client projects from requirements and original interface design through development, deployment and maintenance, presenting proposals directly to clients.',
-        'I developed frontend and backend applications, administered Linux web and mail servers, managed website hosting and installed servers, networks and firewalls at client sites.',
+        'Independently managed client projects from requirements and original interface design through development, deployment and maintenance, presenting proposals directly to clients.',
+        'Developed frontend and backend applications, administered Linux web and mail servers, managed website hosting and installed servers, networks and firewalls at client sites.',
       ],
     },
   ],
@@ -258,7 +258,7 @@ export const en: Copy = {
       description:
         'A space exploration prototype operated through maps, sensors and shipboard panels. Simulation and interface development for galaxy navigation and ship systems management.',
       detail:
-        'I stopped development because I did not see a sustainable path to bringing it to market. The prototype remains an experiment in interaction design, data visualization and software development.',
+        'Development stopped because the path to market did not look sustainable. The prototype remains an experiment in interaction design, data visualization and software development.',
       tags: ['TypeScript', 'PixiJS', 'WebGL', 'Simulation'],
       gallery: [
         {

@@ -186,11 +186,11 @@ export const it: Copy = {
       tags: ['React', 'TypeScript', 'Microfrontend', '16 progetti', '12+ team', 'Quality gates'],
       current: true,
       paragraphs: [
-        '<b>Piattaforma e direzione tecnica.</b> Su Tosca Cloud ho lavorato alla monorepo React e TypeScript condivisa da 16 progetti e oltre 12 team. Ho proposto cambiamenti architetturali per la revisione dell’architetto, definito standard e roadmap di migrazione, affiancato gli sviluppatori ogni giorno e tenuto presentazioni settimanali nei Frontend Tech Talk.',
-        '<b>Performance di build e runtime.</b> Ho progettato e implementato la migrazione da Webpack a Vite e da Jest a Vitest. Lo step di build in CI per ogni microfrontend è passato da 2–3 minuti a circa 25 secondi e gli artefatti complessivi si sono ridotti di oltre il 70%. Ho anche ottimizzato l’inizializzazione dei servizi e il caricamento degli asset.',
-        '<b>Architettura condivisa e design system.</b> Ho migrato tutti i 18 microfrontend a una nuova major del design system, introducendo modalità scura, provider compatibili tra versioni dei temi e controlli automatici sulle deprecazioni. Ho sviluppato un client di autenticazione runtime condiviso, integrato in circa metà dei microfrontend.',
-        '<b>Sviluppo di prodotto.</b> Ho sviluppato da zero il frontend di API Playground con designer e sviluppatori backend, definendo requisiti dell’interfaccia e regole di validazione. Ho progettato e implementato autonomamente il frontend di API Connections in due settimane.',
-        '<b>Developer experience.</b> Ho progettato pipeline CI/CD, merge queue e controlli automatici per ridurre il lavoro ripetitivo dei team, oltre a dashboard dei deployment e strumenti di generazione del codice. Ho introdotto pnpm su Tosca Cloud e integrato la code review assistita da AI.',
+        '<b>Piattaforma e direzione tecnica.</b> Proposte architetturali sottoposte alla revisione dell’architetto del prodotto nella monorepo React e TypeScript di Tosca Cloud, condivisa da 16 progetti e oltre 12 team. Definizione di standard e roadmap di migrazione, affiancamento quotidiano agli sviluppatori e presentazioni settimanali nei Frontend Tech Talk.',
+        '<b>Performance di build e runtime.</b> Progettazione e implementazione delle migrazioni da Webpack a Vite e da Jest a Vitest. Lo step di build in CI per ogni microfrontend è passato da 2–3 minuti a circa 25 secondi e gli artefatti complessivi si sono ridotti di oltre il 70%. Ottimizzazione dell’inizializzazione dei servizi e del caricamento degli asset.',
+        '<b>Architettura condivisa e design system.</b> Migrazione di tutti i 18 microfrontend a una nuova major del design system, con modalità scura, provider compatibili tra versioni dei temi e controlli automatici sulle deprecazioni. Sviluppo di un client di autenticazione runtime condiviso, integrato in circa metà dei microfrontend.',
+        '<b>Sviluppo di prodotto.</b> Realizzazione da zero del frontend di API Playground con designer e sviluppatori backend, definendo requisiti dell’interfaccia e regole di validazione. Progettazione e implementazione in autonomia del frontend di API Connections in due settimane.',
+        '<b>Developer experience.</b> Progettazione di pipeline CI/CD, merge queue e controlli automatici per ridurre il lavoro ripetitivo dei team. Sviluppo di dashboard dei deployment e strumenti di generazione del codice, introduzione di pnpm su Tosca Cloud e integrazione della code review assistita da AI.',
       ],
     },
     {
@@ -201,9 +201,9 @@ export const it: Copy = {
       context: 'Piattaforma e-commerce per piantare alberi',
       tags: ['React', 'Vue', 'GraphQL', 'Migrazione storefront'],
       paragraphs: [
-        'Ho contribuito alla migrazione dello storefront dal monolite PHP a Vue e poi React, integrando i microservizi e lavorando al BFF Node.js/GraphQL con il team backend.',
-        'Ho sviluppato funzionalità per i clienti e pagine per le campagne con i team di design e design system.',
-        '<b>Forestry.</b> Come unico frontend engineer ho progettato e sviluppato da zero l’applicazione centrale per le operazioni forestali, scegliendone architettura e tecnologie. Ho integrato API GraphQL federate, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD per la gestione di alberi, specie e luoghi di impianto.',
+        'Contributo alla migrazione dello storefront dal monolite PHP a Vue e poi React, con integrazione dei microservizi e lavoro sul BFF Node.js/GraphQL insieme al team backend.',
+        'Sviluppo di funzionalità per i clienti e pagine per le campagne con i team di design e design system.',
+        '<b>Forestry.</b> Progettazione e sviluppo da zero dell’applicazione centrale per le operazioni forestali come unico frontend engineer, con scelta di architettura e tecnologie. Integrazione di API GraphQL federate, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD per la gestione di alberi, specie e luoghi di impianto.',
       ],
     },
     {
@@ -214,8 +214,8 @@ export const it: Copy = {
       context: 'E-commerce di lusso',
       tags: ['React', 'Webpack', 'E-commerce', 'CMS'],
       paragraphs: [
-        'Con la supervisione del technical lead ho proposto e implementato la modernizzazione progressiva dello storefront legacy ASP, PHP e jQuery con React e Webpack, introducendo Angular per il CMS interno.',
-        'Ho continuato a sviluppare funzionalità durante la migrazione, mantenendo operativo l’e-commerce.',
+        'Modernizzazione progressiva dello storefront legacy ASP, PHP e jQuery con React e Webpack, proposta e implementata con la supervisione del technical lead. Introduzione di Angular per il CMS interno.',
+        'Sviluppo di nuove funzionalità durante la migrazione, mantenendo operativo l’e-commerce.',
       ],
     },
     {
@@ -226,8 +226,8 @@ export const it: Copy = {
       context: 'Agenzia web e servizi IT',
       tags: ['Design', 'Web', 'Backend', 'Infrastruttura'],
       paragraphs: [
-        'Ho gestito autonomamente i progetti dei clienti, dalla raccolta dei requisiti e dal design originale allo sviluppo, al rilascio e alla manutenzione, presentando direttamente le proposte.',
-        'Ho sviluppato applicazioni frontend e backend, amministrato server web e di posta Linux, gestito l’hosting dei siti e installato server, reti e firewall presso i clienti.',
+        'Gestione autonoma dei progetti dei clienti, dalla raccolta dei requisiti e dal design originale allo sviluppo, al rilascio e alla manutenzione, con presentazione diretta delle proposte.',
+        'Sviluppo di applicazioni frontend e backend, amministrazione di server web e di posta Linux, gestione dell’hosting dei siti e installazione di server, reti e firewall presso i clienti.',
       ],
     },
   ],
@@ -259,7 +259,7 @@ export const it: Copy = {
       description:
         'Un prototipo di esplorazione spaziale controllato attraverso mappe, sensori e pannelli di bordo. Sviluppo della simulazione e delle interfacce per navigare la galassia e gestire i sistemi della nave.',
       detail:
-        'Ho interrotto lo sviluppo perché non vedevo un percorso sostenibile per portarlo sul mercato. Il prototipo resta un esperimento di design delle interazioni, visualizzazione dei dati e sviluppo software.',
+        'Sviluppo interrotto perché non emergeva un percorso sostenibile verso il mercato. Il prototipo resta un esperimento di design delle interazioni, visualizzazione dei dati e sviluppo software.',
       tags: ['TypeScript', 'PixiJS', 'WebGL', 'Simulazione'],
       gallery: [
         {
