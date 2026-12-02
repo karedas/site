@@ -43,7 +43,7 @@ export const en: Copy = {
       { label: 'Languages', value: 'IT · EN · DE in progress' },
     ],
     intro:
-      'Over 18 years building web software, mainly in frontend engineering: applications, shared libraries and developer tools. Architecture, performance and integration work with teams, from technical decisions through to implementation.',
+      'Over 18 years building web software. I work on frontend architecture, developer tooling and product development, with a focus on shared platforms and technical direction across engineering teams. I stay hands-on, from design decisions to implementation.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Email me', cv: 'Download CV' },
   },
 
@@ -185,11 +185,11 @@ export const en: Copy = {
       tags: ['React', 'TypeScript', 'Micro-frontends', '16 projects', '12+ teams', 'Quality gates'],
       current: true,
       paragraphs: [
-        '<b>Platform and governance.</b> On Tosca Cloud, I worked on a React and TypeScript monorepo shared by 16 projects and over 12 teams. I defined solutions for shared initiatives with developers, engineering managers, principal engineers and product stakeholders.',
-        '<b>Development and maintenance.</b> I built shared libraries, tools and configurations, resolved cross-project issues and helped colleagues implement migrations. I defined module and dependency boundaries, wrote ADRs and automated checks for repository rules.',
-        '<b>Repository, pipelines and performance.</b> I administered the Tosca Cloud GitHub repository and worked on GitHub Actions and Azure Pipelines for builds, tests and releases. I optimized builds and caching and modernized development and testing tools.',
-        '<b>Design system.</b> I worked with designers on the system shared by Tosca Cloud and NeoLoad, building the infrastructure for upgrades. I coordinated migrations with teams and updated shared components and themes myself to resolve inconsistencies between products.',
-        '<b>AI in development.</b> I evaluated assistants on real tasks, maintained repository instructions and context, and verified changes through review and tests. Product features remained with their respective teams, where I could also contribute.',
+        '<b>Platform and technical direction.</b> On Tosca Cloud, I worked on a React and TypeScript monorepo shared by 16 projects and over 12 teams. I proposed architectural changes with the product architect, defined shared standards and migration roadmaps, mentored engineers and presented weekly Frontend Tech Talks.',
+        '<b>Build and runtime performance.</b> I planned and implemented the migration from Webpack to Vite and Jest to Vitest across the micro-frontends, consolidating tooling and caching. Average builds went from roughly 2–3 minutes to 25 seconds, and the total build size fell by over 70%. I also optimized service initialization and asset loading.',
+        '<b>Shared architecture and design systems.</b> I migrated 18 micro-frontends to a new major design system release, introduced dark mode, compatible theme providers and automated deprecation checks. I also developed a shared runtime authentication client and integrated it into approximately half of the micro-frontends.',
+        '<b>Product development.</b> I built the API Playground frontend from scratch with designers and backend engineers, defining UI requirements and validation rules. I independently designed and implemented the API Connections frontend in two weeks.',
+        '<b>Developer experience.</b> I designed CI/CD workflows, introduced merge queues, automated quality checks, deployment dashboards and code generation. I introduced pnpm on Tosca Cloud and integrated AI-assisted code review with the same verification standards as other code.',
       ],
     },
     {
