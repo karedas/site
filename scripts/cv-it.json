@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Sviluppo web, piattaforme frontend e strumenti per sviluppatori",
   "location": "Vienna, Austria | Remoto o ibrido",
-  "profile": "Sviluppo applicazioni web da oltre 18 anni, con una forte esperienza nel frontend e un percorso iniziato nel web design. Scrivo codice, sviluppo risorse condivise e lavoro con i team su architettura, performance e strumenti di sviluppo. Ho lavorato anche su sistemi backend e infrastruttura.",
+  "profile": "Sviluppo software per il web da oltre 18 anni. In Tricentis mi sono occupato di architettura frontend, sviluppo di prodotto e strumenti condivisi per oltre 12 team. Progetto e implemento soluzioni, definisco standard tecnici e aiuto gli sviluppatori a risolvere problemi trasversali.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -11,13 +11,19 @@
       "context": "Esperienza su Tosca Cloud, Tosca Road e qTest",
       "location": "Vienna, Austria",
       "dates": "2023 - oggi",
-      "bullet_labels": ["Collaborazione", "Sviluppo", "Migrazioni", "Repository e CI", "AI"],
+      "bullet_labels": [
+        "Direzione tecnica",
+        "Performance",
+        "Design system",
+        "Sviluppo prodotto",
+        "Developer experience"
+      ],
       "bullets": [
-        "Su Tosca Cloud, 16 progetti e oltre 12 team, ho definito soluzioni per la monorepo con sviluppatori, engineering manager, principal engineer e product.",
-        "Ho sviluppato librerie e strumenti comuni e risolto problemi trasversali; le feature erano dei team di prodotto. Ho scritto ADR e automatizzato i controlli sulle regole.",
-        "Ho creato l’infrastruttura per aggiornare il design system di Tosca Cloud e NeoLoad, supportato le migrazioni e aggiornato componenti e temi.",
-        "Ho amministrato il repository GitHub e automatizzato GitHub Actions e Azure Pipelines. Ho ottimizzato build e cache e modernizzato gli strumenti.",
-        "Ho valutato Claude, Cursor e altri strumenti su attività reali, curando il contesto del repository e verificando il codice con review e test."
+        "Su Tosca Cloud ho definito standard e roadmap di migrazione per oltre 12 team con l’architetto del prodotto, revisionato modifiche trasversali e affiancato gli sviluppatori.",
+        "Ho progettato e implementato le migrazioni da Webpack a Vite e da Jest a Vitest: lo step di build in CI per microfrontend è passato da 2–3 minuti a circa 25 secondi; gli artefatti complessivi si sono ridotti di oltre il 70%.",
+        "Ho migrato 18 microfrontend a una nuova major del design system, introducendo modalità scura, provider compatibili e controlli automatici sulle deprecazioni.",
+        "Ho sviluppato API Playground da zero e consegnato API Connections in autonomia in due settimane. Ho sviluppato un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
+        "Ho progettato pipeline CI/CD, merge queue, quality gate e dashboard dei deployment. Ho introdotto pnpm e la code review assistita da AI."
       ]
     },
     {
@@ -26,9 +32,8 @@
       "location": "Firenze, Italia",
       "dates": "2019 - 2023",
       "bullets": [
-        "Dal sito e CMS in Vue ho partecipato alla migrazione dello storefront dal monolite PHP a React e al BFF Node.js/GraphQL, collaborando con il team backend.",
-        "Ho sviluppato interfacce per campagne ad alto traffico, collaborando con design e design system per rispettare mockup e standard condivisi.",
-        "Negli ultimi due anni ero l’unico frontend developer nel team backend: ho sviluppato da zero il back-office con gli utenti delle operazioni forestali."
+        "Ho contribuito alla migrazione dal monolite PHP a Vue e poi React, integrando microservizi e il BFF Node.js/GraphQL.",
+        "Ho progettato e sviluppato Forestry da zero come unico frontend engineer, scegliendo architettura e tecnologie. Ho integrato GraphQL federato, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD."
       ]
     },
     {
@@ -37,18 +42,17 @@
       "location": "Firenze, Italia",
       "dates": "2017 - 2019",
       "bullets": [
-        "Ho modernizzato il frontend di un e-commerce di lusso in produzione, introducendo gradualmente React e Webpack e continuando a sviluppare funzionalità.",
-        "Ho lavorato sullo storefront e sul CMS interno per ordini e operazioni quotidiane."
+        "Con la supervisione del technical lead ho proposto e implementato la modernizzazione dello storefront legacy ASP, PHP e jQuery con React e Webpack, introducendo Angular per il CMS interno."
       ]
     },
     {
-      "role": "Head of Web - Designer & Developer",
+      "role": "Web Designer & Developer",
       "company": "Easysystem",
       "location": "Figline Valdarno, Italia",
       "dates": "2007 - 2017",
       "bullets": [
-        "Ho iniziato dal design e dallo sviluppo di siti web, lavorando poi anche su applicazioni frontend e backend, identità visive e materiali stampati.",
-        "Ho installato server, reti e firewall per aziende clienti del distretto toscano della pelle e della moda."
+        "Ho gestito autonomamente i progetti dei clienti, dai requisiti e dal design originale allo sviluppo e al rilascio.",
+        "Ho amministrato server web e di posta Linux e hosting di siti, sviluppato applicazioni frontend e backend e installato reti e firewall."
       ]
     }
   ],
@@ -73,7 +77,10 @@
       "Monorepo e gestione dei pacchetti",
       "Nx | Turborepo | pnpm workspaces | Governance e dipendenze"
     ],
-    ["Build e bundling", "Vite | Webpack | Cache delle build | Performance delle build"],
+    [
+      "Build e bundling",
+      "Vite | Webpack | Cache delle build | Performance delle build"
+    ],
     [
       "Test e qualità del codice",
       "Vitest | Jest | Testing Library | Playwright | Storybook | ESLint | Biome | Oxlint | Prettier"
@@ -96,7 +103,7 @@
     ],
     [
       "Piattaforme e infrastruttura",
-      "Cloudflare | Windows Server | Reti | Firewall | Windows Restart Manager API"
+      "Linux | Server web e posta | Cloudflare | Amazon S3 | Reti | Firewall | Windows Restart Manager API"
     ]
   ],
   "projects": [
@@ -119,8 +126,14 @@
     }
   ],
   "education": [
-    ["Certificato tecnico superiore IFTS", "Programmazione di applicazioni web Java."],
-    ["Diploma in Arte", "Istituto Statale d’Arte di Firenze - Arte e Design."]
+    [
+      "Certificato tecnico superiore IFTS",
+      "Programmazione di applicazioni web Java."
+    ],
+    [
+      "Diploma in Arte",
+      "Istituto Statale d’Arte di Firenze - Arte e Design."
+    ]
   ],
   "languages": "Italiano: madrelingua | Inglese: professionale | Tedesco: base, in studio",
   "privacy": "Autorizzo il trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR)."
