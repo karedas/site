@@ -44,7 +44,7 @@ export const it: Copy = {
       { label: 'Lingue', value: 'IT · EN · DE in corso' },
     ],
     intro:
-      'Oltre 18 anni nello sviluppo di software per il web, soprattutto frontend: applicazioni, librerie condivise e strumenti per sviluppatori. Architettura, performance e integrazioni insieme ai team, dalle decisioni tecniche all’implementazione.',
+      'Oltre 18 anni nello sviluppo di software per il web. Mi occupo di architettura frontend, strumenti per sviluppatori e sviluppo di prodotto, con particolare attenzione alle piattaforme condivise e alla direzione tecnica dei team. Seguo il lavoro dalle decisioni di progettazione all’implementazione.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Scrivimi', cv: 'Scarica il CV' },
   },
 
@@ -186,11 +186,11 @@ export const it: Copy = {
       tags: ['React', 'TypeScript', 'Microfrontend', '16 progetti', '12+ team', 'Quality gates'],
       current: true,
       paragraphs: [
-        '<b>Piattaforma e governance.</b> Su Tosca Cloud ho lavorato alla monorepo React e TypeScript condivisa da 16 progetti e oltre 12 team. Con sviluppatori, engineering manager, principal engineer e referenti di prodotto definivo le soluzioni per le iniziative comuni.',
-        '<b>Sviluppo e manutenzione.</b> Ho sviluppato librerie, strumenti e configurazioni condivise, risolto problemi trasversali e affiancato i colleghi nelle migrazioni. Ho definito confini tra moduli e dipendenze, scritto ADR e automatizzato i controlli sulle regole della repository.',
-        '<b>Repository, pipeline e performance.</b> Ho amministrato la repository GitHub di Tosca Cloud e lavorato su GitHub Actions e Azure Pipelines per build, test e rilasci. Ho ottimizzato build e cache e modernizzato gli strumenti di sviluppo e test.',
-        '<b>Design system.</b> Ho collaborato con i designer sul sistema condiviso da Tosca Cloud e NeoLoad, creando l’infrastruttura per gli aggiornamenti. Ho concordato le migrazioni con i team e aggiornato anche direttamente componenti e temi per risolvere le incoerenze tra prodotti.',
-        '<b>AI nel lavoro di sviluppo.</b> Ho valutato gli assistenti su attività reali, curato istruzioni e contesto della repository e verificato le modifiche con review e test. Le feature di prodotto restavano di competenza dei rispettivi team, ai quali potevo contribuire.',
+        '<b>Piattaforma e direzione tecnica.</b> Su Tosca Cloud ho lavorato alla monorepo React e TypeScript condivisa da 16 progetti e oltre 12 team. Ho proposto cambiamenti architetturali per la revisione dell’architetto, definito standard e roadmap di migrazione, affiancato gli sviluppatori ogni giorno e tenuto presentazioni settimanali nei Frontend Tech Talk.',
+        '<b>Performance di build e runtime.</b> Ho progettato e implementato la migrazione da Webpack a Vite e da Jest a Vitest. Lo step di build in CI per ogni microfrontend è passato da 2–3 minuti a circa 25 secondi e gli artefatti complessivi si sono ridotti di oltre il 70%. Ho anche ottimizzato l’inizializzazione dei servizi e il caricamento degli asset.',
+        '<b>Architettura condivisa e design system.</b> Ho migrato tutti i 18 microfrontend a una nuova major del design system, introducendo modalità scura, provider compatibili tra versioni dei temi e controlli automatici sulle deprecazioni. Ho sviluppato un client di autenticazione runtime condiviso, integrato in circa metà dei microfrontend.',
+        '<b>Sviluppo di prodotto.</b> Ho sviluppato da zero il frontend di API Playground con designer e sviluppatori backend, definendo requisiti dell’interfaccia e regole di validazione. Ho progettato e implementato autonomamente il frontend di API Connections in due settimane.',
+        '<b>Developer experience.</b> Ho progettato pipeline CI/CD, merge queue e controlli automatici per ridurre il lavoro ripetitivo dei team, oltre a dashboard dei deployment e strumenti di generazione del codice. Ho introdotto pnpm su Tosca Cloud e integrato la code review assistita da AI.',
       ],
     },
     {
@@ -201,10 +201,9 @@ export const it: Copy = {
       context: 'Piattaforma e-commerce per piantare alberi',
       tags: ['React', 'Vue', 'GraphQL', 'Migrazione storefront'],
       paragraphs: [
-        'Ho lavorato al sito e al CMS in Vue, poi ho partecipato alla migrazione dello storefront dal monolite PHP a React, durante la crescita dell’azienda da circa 20 a <b>oltre 150 persone</b>.',
-        'Nel passaggio verso i microservizi ho contribuito al backend-for-frontend (BFF) con Node.js e GraphQL, collaborando con i colleghi che seguivano il backend.',
-        'Ho sviluppato funzionalità e pagine per le campagne, confrontandomi regolarmente con i team di design e design system per rispettare mockup e standard condivisi.',
-        'Negli ultimi due anni ero l’unico frontend developer nel team del back-office: l’ho costruito da zero insieme agli sviluppatori backend e alle persone delle operazioni forestali che lo usavano.',
+        'Ho contribuito alla migrazione dello storefront dal monolite PHP a Vue e poi React, integrando i microservizi e lavorando al BFF Node.js/GraphQL con il team backend.',
+        'Ho sviluppato funzionalità per i clienti e pagine per le campagne con i team di design e design system.',
+        '<b>Forestry.</b> Come unico frontend engineer ho progettato e sviluppato da zero l’applicazione centrale per le operazioni forestali, scegliendone architettura e tecnologie. Ho integrato API GraphQL federate, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD per la gestione di alberi, specie e luoghi di impianto.',
       ],
     },
     {
@@ -215,23 +214,20 @@ export const it: Copy = {
       context: 'E-commerce di lusso',
       tags: ['React', 'Webpack', 'E-commerce', 'CMS'],
       paragraphs: [
-        'Introduzione graduale di React e di una nuova configurazione Webpack per modernizzare il frontend di un e-commerce di lusso in produzione.',
-        'Rilascio di nuove funzionalità durante la migrazione, con il negozio sempre online.',
-        'Sviluppo sullo storefront e sul CMS interno per gli ordini e la gestione quotidiana del negozio.',
+        'Con la supervisione del technical lead ho proposto e implementato la modernizzazione progressiva dello storefront legacy ASP, PHP e jQuery con React e Webpack, introducendo Angular per il CMS interno.',
+        'Ho continuato a sviluppare funzionalità durante la migrazione, mantenendo operativo l’e-commerce.',
       ],
     },
     {
       years: '2007 · 2017',
       place: 'FIGLINE VALDARNO, IT',
-      title: 'Head of Web · Designer & Developer',
+      title: 'Web Designer & Developer',
       company: 'Easysystem',
       context: 'Agenzia web e servizi IT',
       tags: ['Design', 'Web', 'Backend', 'Infrastruttura'],
       paragraphs: [
-        'Un ruolo iniziato nel design e ampliato negli anni allo sviluppo web, ai sistemi backend e all’infrastruttura presso i clienti.',
-        'Progettazione da zero di siti, interfacce, identità visive e materiali per la stampa per i clienti.',
-        'Ho seguito siti e applicazioni dalla progettazione allo sviluppo e al rilascio, occupandomi anche della manutenzione e della risoluzione dei problemi presso i clienti.',
-        'Installazione di server, reti e firewall presso i clienti, comprese le manifatture del distretto toscano della pelle e della moda.',
+        'Ho gestito autonomamente i progetti dei clienti, dalla raccolta dei requisiti e dal design originale allo sviluppo, al rilascio e alla manutenzione, presentando direttamente le proposte.',
+        'Ho sviluppato applicazioni frontend e backend, amministrato server web e di posta Linux, gestito l’hosting dei siti e installato server, reti e firewall presso i clienti.',
       ],
     },
   ],

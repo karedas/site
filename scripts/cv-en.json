@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Web development, frontend platforms and developer tools",
   "location": "Vienna, Austria | Remote or hybrid",
-  "profile": "I have been building web applications for over 18 years, with deep frontend experience and a background in web design. I write code, build shared resources and work with teams on architecture, performance and developer tools. I have also worked on backend systems and infrastructure.",
+  "profile": "I have been building web software for over 18 years. My work covers frontend architecture, product development and shared tooling across engineering teams. I design and implement solutions, define technical standards and help engineers resolve cross-team problems.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -11,13 +11,19 @@
       "context": "Experience across Tosca Cloud, Tosca Road and qTest",
       "location": "Vienna, Austria",
       "dates": "2023 - present",
-      "bullet_labels": ["Collaboration", "Development", "Migrations", "Repository & CI", "AI"],
+      "bullet_labels": [
+        "Technical direction",
+        "Build performance",
+        "Design systems",
+        "Product development",
+        "Developer experience"
+      ],
       "bullets": [
-        "On Tosca Cloud, spanning 16 projects and 12+ teams, I defined monorepo solutions with developers, engineering managers, principal engineers and product stakeholders.",
-        "I built shared libraries and tools and resolved cross-project issues; product teams owned their features. I wrote ADRs and automated checks for repository rules.",
-        "I built infrastructure for Tosca Cloud and NeoLoad design system upgrades, supported migrations and updated shared components and themes.",
-        "I administered the GitHub repository and automated GitHub Actions and Azure Pipelines. I optimized builds and caching and modernized developer tools.",
-        "I evaluated Claude, Cursor and other tools on real tasks, maintained repository context and checked the resulting code through review and tests."
+        "Defined shared standards and migration roadmaps for 12+ teams on Tosca Cloud, working with the product architect; reviewed cross-team changes and mentored engineers daily.",
+        "Designed and implemented the Webpack-to-Vite and Jest-to-Vitest migrations. Per-micro-frontend CI build steps fell from 2–3 minutes to about 25 seconds; combined build artifacts shrank by over 70%.",
+        "Migrated 18 micro-frontends to a new design system major release, adding dark mode, compatible theme providers and automated deprecation checks.",
+        "Built API Playground from scratch and independently delivered API Connections in two weeks. Developed a shared Axios authentication runtime, integrated into about half of the micro-frontends.",
+        "Designed CI/CD pipelines, merge queues, quality gates and deployment dashboards. Introduced pnpm and AI-assisted code review."
       ]
     },
     {
@@ -26,9 +32,8 @@
       "location": "Florence, Italy",
       "dates": "2019 - 2023",
       "bullets": [
-        "I worked on the Vue website and CMS, helped migrate the storefront from a PHP monolith to React and contributed to the Node.js/GraphQL BFF alongside the backend team.",
-        "I built interfaces for high-traffic campaigns, working with design and design system teams to match mockups and shared standards.",
-        "For the final two years, I was the only frontend developer alongside the backend team, building the back-office from scratch with the people running forestry operations."
+        "Contributed to the migration from a PHP monolith through Vue to React, integrating microservices and the Node.js/GraphQL BFF.",
+        "Built Forestry from scratch as the sole frontend engineer, owning architecture and technology choices. Integrated federated GraphQL, GPS maps, Amazon S3 media, permissions and CRUD workflows."
       ]
     },
     {
@@ -37,18 +42,17 @@
       "location": "Florence, Italy",
       "dates": "2017 - 2019",
       "bullets": [
-        "I modernized the frontend of a live luxury e-commerce platform, introducing React and Webpack incrementally while continuing to build features.",
-        "I worked on the storefront and the internal CMS used for orders and daily operations."
+        "Under the guidance of the technical lead, proposed and implemented incremental modernization of a legacy ASP, PHP and jQuery storefront with React and Webpack, introducing Angular for the internal CMS."
       ]
     },
     {
-      "role": "Head of Web - Designer & Developer",
+      "role": "Web Designer & Developer",
       "company": "Easysystem",
       "location": "Figline Valdarno, Italy",
       "dates": "2007 - 2017",
       "bullets": [
-        "I started by designing and building websites, then also worked on frontend and backend applications, visual identities and print materials.",
-        "I installed servers, networks and firewalls for clients in Tuscany's leather and fashion district."
+        "Independently managed client projects from requirements and original design through development and deployment.",
+        "Administered Linux web and mail servers and website hosting; developed frontend and backend applications and installed networks and firewalls."
       ]
     }
   ],
@@ -96,7 +100,7 @@
     ],
     [
       "Platforms & infrastructure",
-      "Cloudflare | Windows Server | Networking | Firewalls | Windows Restart Manager API"
+      "Linux | Web and mail server administration | Cloudflare | Amazon S3 | Networking | Firewalls | Windows Restart Manager API"
     ]
   ],
   "projects": [

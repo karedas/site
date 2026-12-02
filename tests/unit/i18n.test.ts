@@ -80,6 +80,15 @@ describe('the work history', () => {
     expect(leafPaths(cvEn).sort()).toEqual(leafPaths(cvIt).sort());
     expect(cvEn.title).toBe(cvIt.title);
     expect(cvEn.jobs.map((job) => job.company)).toEqual(cvIt.jobs.map((job) => job.company));
+    for (const [locale, cv] of [
+      ['en', cvEn],
+      ['it', cvIt],
+    ] as const) {
+      expect(cv.jobs.map((job) => job.role)).toEqual(getCopy(locale).work.map((job) => job.title));
+      for (const job of cv.jobs) {
+        if (job.bullet_labels) expect(job.bullet_labels).toHaveLength(job.bullets.length);
+      }
+    }
     expect(cvEn.jobs[0]?.context).toBe(getCopy('en').work[0]?.context);
     expect(cvEn.jobs[0]?.dates).toBe('2023 - present');
     expect(cvEn.profile).not.toMatch(/Tricentis|Staff Engineer|full.stack/i);
@@ -100,7 +109,7 @@ describe('the work history', () => {
     expect(cvIt.title).toBe(getCopy('it').work[0]?.title);
     expect(cvIt.profile).not.toMatch(/Tricentis|Staff Engineer|full.stack/i);
     const role = cvIt.jobs[0]?.bullets.join(' ') ?? '';
-    for (const term of ['ADR', 'design system', 'GitHub', 'Azure Pipelines', 'team di prodotto']) {
+    for (const term of ['roadmap', 'design system', 'Vite', 'Vitest', 'CI/CD', 'pnpm']) {
       expect(role).toContain(term);
     }
     expect(role).not.toMatch(/Playwright|Okta|OpenTelemetry/);
@@ -139,11 +148,22 @@ describe('the work history', () => {
 });
 
 describe('focus and personal projects', () => {
-  it('keeps tool names in capabilities without turning recent tasks into achievements', () => {
+  it('keeps build metrics scoped and capabilities separate from experience', () => {
     for (const locale of LOCALES) {
       const copy = getCopy(locale);
       const currentRole = copy.work[0]?.paragraphs.join(' ') ?? '';
-      expect(currentRole).toContain('ADR');
+      const cv = locale === 'en' ? cvEn : cvIt;
+      for (const text of [currentRole, cv.jobs[0]?.bullets.join(' ') ?? '']) {
+        expect(text).toMatch(
+          /CI build step.*micro-frontend|micro-frontend CI build step|build in CI per (?:ogni )?microfrontend/i,
+        );
+        expect(text).toMatch(/2–3/);
+        expect(text).toMatch(/25/);
+        expect(text).toMatch(/(?:combined build artifacts|artefatti complessivi).*70%/i);
+        expect(text).toMatch(/18 micro-?frontends?/i);
+        expect(text).toContain('API Playground');
+        expect(text).toContain('API Connections');
+      }
       expect(currentRole).toMatch(/design system/i);
       expect(currentRole).not.toContain('Playwright');
       expect(copy.focus.flatMap((group) => group.items)).toContain('Playwright');
