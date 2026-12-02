@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Sviluppo web, piattaforme frontend e strumenti per sviluppatori",
   "location": "Vienna, Austria | Remoto o ibrido",
-  "profile": "Sviluppo software per il web da oltre 18 anni. In Tricentis mi sono occupato di architettura frontend, sviluppo di prodotto e strumenti condivisi per oltre 12 team. Progetto e implemento soluzioni, definisco standard tecnici e aiuto gli sviluppatori a risolvere problemi trasversali.",
+  "profile": "Sviluppo software per il web da oltre 18 anni. Mi occupo di architettura frontend, sviluppo di prodotto e strumenti condivisi tra team. Progetto e implemento soluzioni, definisco standard tecnici e aiuto gli sviluppatori a risolvere problemi trasversali.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -77,10 +77,7 @@
       "Monorepo e gestione dei pacchetti",
       "Nx | Turborepo | pnpm workspaces | Governance e dipendenze"
     ],
-    [
-      "Build e bundling",
-      "Vite | Webpack | Cache delle build | Performance delle build"
-    ],
+    ["Build e bundling", "Vite | Webpack | Cache delle build | Performance delle build"],
     [
       "Test e qualità del codice",
       "Vitest | Jest | Testing Library | Playwright | Storybook | ESLint | Biome | Oxlint | Prettier"
@@ -126,14 +123,8 @@
     }
   ],
   "education": [
-    [
-      "Certificato tecnico superiore IFTS",
-      "Programmazione di applicazioni web Java."
-    ],
-    [
-      "Diploma in Arte",
-      "Istituto Statale d’Arte di Firenze - Arte e Design."
-    ]
+    ["Certificato tecnico superiore IFTS", "Programmazione di applicazioni web Java."],
+    ["Diploma in Arte", "Istituto Statale d’Arte di Firenze - Arte e Design."]
   ],
   "languages": "Italiano: madrelingua | Inglese: professionale | Tedesco: base, in studio",
   "privacy": "Autorizzo il trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR)."

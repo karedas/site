@@ -3,7 +3,7 @@
   "title": "Senior Software Engineer",
   "subtitle": "Web development, frontend platforms and developer tools",
   "location": "Vienna, Austria | Remote or hybrid",
-  "profile": "I have been building web software for over 18 years. My work at Tricentis covers frontend architecture, product development and shared tooling for 12+ engineering teams. I design and implement solutions, define technical standards and help engineers resolve cross-team problems.",
+  "profile": "I have been building web software for over 18 years. My work covers frontend architecture, product development and shared tooling across engineering teams. I design and implement solutions, define technical standards and help engineers resolve cross-team problems.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -42,7 +42,7 @@
       "location": "Florence, Italy",
       "dates": "2017 - 2019",
       "bullets": [
-        "Proposed and implemented incremental modernization of a legacy ASP, PHP and jQuery storefront with React and Webpack, introducing Angular for the internal CMS under the guidance of the technical lead."
+        "Under the guidance of the technical lead, proposed and implemented incremental modernization of a legacy ASP, PHP and jQuery storefront with React and Webpack, introducing Angular for the internal CMS."
       ]
     },
     {
@@ -77,10 +77,7 @@
       "Monorepos & package management",
       "Nx | Turborepo | pnpm workspaces | Governance & dependencies"
     ],
-    [
-      "Build & bundling",
-      "Vite | Webpack | Build caching | Build performance"
-    ],
+    ["Build & bundling", "Vite | Webpack | Build caching | Build performance"],
     [
       "Testing & code quality",
       "Vitest | Jest | Testing Library | Playwright | Storybook | ESLint | Biome | Oxlint | Prettier"
@@ -130,10 +127,7 @@
       "IFTS Advanced Technical Certificate",
       "Software Development - Java web application programmer diploma."
     ],
-    [
-      "Diploma in Arts",
-      "Istituto Statale d'Arte di Firenze - Art and Design."
-    ]
+    ["Diploma in Arts", "Istituto Statale d'Arte di Firenze - Art and Design."]
   ],
   "languages": "Italian: native | English: professional | German: elementary, currently studying",
   "privacy": "I authorize the processing of my personal data under EU Regulation 2016/679 (GDPR)."
