@@ -22,7 +22,7 @@
         "Definizione di standard e roadmap di migrazione per oltre 12 team su Tosca Cloud con l’architetto del prodotto, revisione di modifiche trasversali e affiancamento agli sviluppatori.",
         "Progettazione e implementazione delle migrazioni da Webpack a Vite e da Jest a Vitest: lo step di build in CI per microfrontend è passato da 2–3 minuti a circa 25 secondi; gli artefatti complessivi si sono ridotti di oltre il 70%.",
         "Migrazione di 18 microfrontend a una nuova major del design system, con modalità scura, provider compatibili e controlli automatici sulle deprecazioni.",
-        "Realizzazione di API Playground da zero e consegna di API Connections in autonomia in due settimane. Sviluppo di un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
+        "Realizzazione da zero del frontend di API Playground e consegna di API Connections in autonomia in due settimane. Sviluppo di un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
         "Progettazione di pipeline CI/CD, merge queue, quality gate e dashboard dei deployment. Introduzione di pnpm e della code review assistita da AI."
       ]
     },

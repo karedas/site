@@ -22,7 +22,7 @@
         "Defined shared standards and migration roadmaps for 12+ teams on Tosca Cloud, working with the product architect; reviewed cross-team changes and mentored engineers daily.",
         "Designed and implemented the Webpack-to-Vite and Jest-to-Vitest migrations. Per-micro-frontend CI build steps fell from 2–3 minutes to about 25 seconds; combined build artifacts shrank by over 70%.",
         "Migrated 18 micro-frontends to a new design system major release, adding dark mode, compatible theme providers and automated deprecation checks.",
-        "Built API Playground from scratch and independently delivered API Connections in two weeks. Developed a shared Axios authentication runtime, integrated into about half of the micro-frontends.",
+        "Built the API Playground frontend from scratch and independently delivered API Connections in two weeks. Developed a shared Axios authentication runtime, integrated into about half of the micro-frontends.",
         "Designed CI/CD pipelines, merge queues, quality gates and deployment dashboards. Introduced pnpm and AI-assisted code review."
       ]
     },
