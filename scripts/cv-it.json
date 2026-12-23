@@ -1,9 +1,9 @@
 {
   "name": "Andrea Lisi",
   "title": "Senior Software Engineer",
-  "subtitle": "Sviluppo web, piattaforme frontend e strumenti per sviluppatori",
+  "subtitle": "React e TypeScript | Architettura frontend | Sviluppo assistito da AI",
   "location": "Vienna, Austria | Remoto o ibrido",
-  "profile": "Oltre 18 anni nello sviluppo di software per il web, tra architettura frontend, sviluppo di prodotto e strumenti condivisi tra team. Progettazione e implementazione di soluzioni, definizione di standard tecnici e supporto agli sviluppatori su problemi trasversali.",
+  "profile": "Senior Software Engineer con oltre 18 anni di esperienza web. Sviluppo React e TypeScript, architettura frontend e developer tooling per oltre 12 team. Uso Claude Code, Cursor e Codex in workflow legati al repository, verificando il codice generato con test e code review.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -23,7 +23,7 @@
         "Progettazione e implementazione delle migrazioni da Webpack a Vite e da Jest a Vitest: lo step di build in CI per microfrontend è passato da 2–3 minuti a circa 25 secondi; gli artefatti complessivi si sono ridotti di oltre il 70%.",
         "Migrazione di 18 microfrontend a una nuova major del design system, con modalità scura, provider compatibili e controlli automatici sulle deprecazioni.",
         "Realizzazione di API Playground da zero e consegna di API Connections in autonomia in due settimane. Sviluppo di un runtime di autenticazione Axios condiviso, integrato in circa metà dei microfrontend.",
-        "Progettazione di pipeline CI/CD, merge queue, quality gate e dashboard dei deployment. Introduzione di pnpm e della code review assistita da AI."
+        "Progettazione di CI/CD, merge queue e dashboard dei deployment. Introduzione di pnpm e review AI; utilizzo Claude Code, Cursor e Codex per il repository, verificando le modifiche con test."
       ]
     },
     {
