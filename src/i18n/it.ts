@@ -8,7 +8,7 @@ export const it: Copy = {
   meta: {
     title: 'Andrea Lisi · Senior Software Engineer · Frontend Platform',
     description:
-      'Senior Software Engineer a Vienna. Oltre 18 anni tra applicazioni web, piattaforme frontend e strumenti per sviluppatori, con un percorso nel web design.',
+      'Senior Software Engineer a Vienna. React, TypeScript, architettura frontend, sviluppo prodotto e AI nello sviluppo per oltre 12 team.',
     ogImageAlt: 'Andrea Lisi, Senior Software Engineer a Vienna',
   },
   aiMeta: {
@@ -37,14 +37,14 @@ export const it: Copy = {
   hero: {
     greeting: 'Ciao. Mi chiamo',
     tagline: 'Senior Software Engineer.',
-    eyebrow: 'Piattaforme frontend, architettura e developer experience',
+    eyebrow: 'React e TypeScript · Architettura frontend · Sviluppo assistito da AI',
     stats: [
       { label: 'Dove vivo', value: 'Vienna, Austria' },
       { label: 'Come lavoro', value: 'Remoto o ibrido', tone: 'now' },
       { label: 'Lingue', value: 'IT · EN · DE in corso' },
     ],
     intro:
-      'Oltre 18 anni nello sviluppo di software per il web. Mi occupo di architettura frontend, strumenti per sviluppatori e sviluppo di prodotto, con particolare attenzione alle piattaforme condivise e alla direzione tecnica dei team. Seguo il lavoro dalle decisioni di progettazione all’implementazione.',
+      'Oltre 18 anni nello sviluppo di software web. In Tricentis ho realizzato miglioramenti alla piattaforma frontend utilizzata da oltre 12 team, dall’architettura agli strumenti per gli sviluppatori fino alle feature React e TypeScript. Utilizzo assistenti AI su attività reali di repository, mantenendo test e code review nel processo di rilascio.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Scrivimi', cv: 'Scarica il CV' },
   },
 
@@ -152,7 +152,7 @@ export const it: Copy = {
         'Cache browser e CDN',
         'Strumenti condivisi',
         'Documentazione',
-        'Valutazione di strumenti AI',
+        'Claude Code, Cursor e Codex',
       ],
     },
   ],
@@ -160,7 +160,7 @@ export const it: Copy = {
   ai: {
     heading: 'Come uso l’AI nello sviluppo',
     summary:
-      'Valutazione di Codex, Claude Code, Cursor e altri assistenti su attività reali di sviluppo. Istruzioni del repository, documentazione e strumenti condivisi per orientarli nel codice. Gli errori ricorrenti sono il punto di partenza per migliorare questo contesto, oltre a correggere il codice.',
+      'Esperienza pratica con Claude Code, Cursor e Codex per implementazioni, refactoring e review nel contesto del repository. Mantengo istruzioni e contesto del progetto e verifico le modifiche generate con test e code review, senza considerare la risposta dell’agente una feature già pronta.',
     moreLabel: 'Come li uso nel lavoro quotidiano',
     paragraphs: [
       'Il lavoro parte da attività reali in un repository condiviso tra più team: prove con Codex, Claude Code, Cursor e altri assistenti, analisi delle difficoltà e manutenzione delle istruzioni, della documentazione e degli strumenti usati per orientarsi nel codice.',
