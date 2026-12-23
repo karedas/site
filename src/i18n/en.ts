@@ -7,7 +7,7 @@ export const en: Copy = {
   meta: {
     title: 'Andrea Lisi · Senior Software Engineer · Frontend Platform',
     description:
-      'Senior Software Engineer in Vienna. 18+ years building web applications, frontend platforms and developer tools, with a background in web design.',
+      'Senior Software Engineer in Vienna. React, TypeScript, frontend architecture, product delivery and AI-assisted engineering across 12+ teams.',
     ogImageAlt: 'Andrea Lisi, Senior Software Engineer in Vienna',
   },
   aiMeta: {
@@ -36,14 +36,14 @@ export const en: Copy = {
   hero: {
     greeting: 'Ciao. My name is',
     tagline: 'Senior Software Engineer.',
-    eyebrow: 'Frontend platforms, architecture & developer experience',
+    eyebrow: 'React & TypeScript · Frontend architecture · AI-assisted engineering',
     stats: [
       { label: 'Based in', value: 'Vienna, Austria' },
       { label: 'Working', value: 'Remote or hybrid', tone: 'now' },
       { label: 'Languages', value: 'IT · EN · DE in progress' },
     ],
     intro:
-      'Over 18 years building web software. I work on frontend architecture, developer tooling and product development, from design decisions to implementation, with a focus on shared platforms and technical direction across engineering teams.',
+      'Over 18 years building web software. At Tricentis I have delivered frontend platform improvements for 12+ engineering teams, from architecture and developer tooling to hands-on React and TypeScript features. I use AI coding assistants on real repository work, with tests and code review remaining part of delivery.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Email me', cv: 'Download CV' },
   },
 
@@ -151,7 +151,7 @@ export const en: Copy = {
         'Browser & CDN caching',
         'Shared tooling',
         'Documentation',
-        'AI tool evaluation',
+        'Claude Code, Cursor & Codex',
       ],
     },
   ],
@@ -159,11 +159,11 @@ export const en: Copy = {
   ai: {
     heading: 'How I use AI in development',
     summary:
-      'Evaluation of Codex, Claude Code, Cursor and other assistants on real development tasks. Repository instructions, documentation and shared tools to help them navigate the code. Recurring mistakes are a starting point for improving that setup, alongside correcting the code.',
+      'Hands-on experience with Claude Code, Cursor and Codex on repository-aware implementation, refactoring and reviews. I maintain repository context and instructions, and validate AI-generated changes through tests and code review rather than treating an agent response as a finished feature.',
     moreLabel: 'Read about my workflow',
     paragraphs: [
-      'The work starts with real tasks in a repository shared by several teams: trying Codex, Claude Code, Cursor and other assistants, checking where they struggle, and maintaining the instructions, documentation and tools they use to navigate the code.',
-      'A missed library or lost context between modules is a reason to look beyond the individual response. What is missing in the repository? Does the problem recur after the correction? Those checks guide changes that other teams can use too.',
+      'I use Claude Code, Cursor and Codex on real engineering tasks within a shared frontend platform: understanding existing modules, implementing and refactoring code, and assessing migration work. Repository-specific rules and documentation help the tools work with established boundaries and standards.',
+      'A plausible diff is not enough. I inspect the changes, run the relevant tests and consider how they affect shared libraries and other teams. When an assistant repeatedly misses context, I improve the instructions or tooling instead of relying on the next prompt to be better.',
     ],
     rulesLead: 'What I work on:',
     rules: [
