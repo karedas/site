@@ -4,6 +4,7 @@ import '@/styles/global.css';
 import '@/styles/motion.css';
 import Analytics from '@/components/analytics.astro';
 import { DEFAULT_LOCALE, getCopy, hrefFor, LOCALES, type Locale, type PageKey } from '@/i18n';
+import { lumina } from '@/i18n/lumina';
 
 type Props = {
   locale: Locale;
@@ -12,10 +13,14 @@ type Props = {
 
 const { locale, page } = Astro.props;
 const copy = getCopy(locale);
-const meta = page === 'ai' ? copy.aiMeta : copy.meta;
+const game = page === 'lumina' ? lumina[locale] : null;
+const meta = game ?? (page === 'ai' ? copy.aiMeta : copy.meta);
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
-const ogImage = new URL('/og-image.png', Astro.site).toString();
+const ogImage = new URL(
+  game ? '/lumina/lumina-social-v2.jpg' : '/og-image.png',
+  Astro.site,
+).toString();
 const fontHref =
   'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap';
 ---
@@ -55,16 +60,16 @@ const fontHref =
     <meta property="og:locale" content={locale === 'it' ? 'it_IT' : 'en_US'} />
     <meta property="og:site_name" content="Andrea Lisi" />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:type" content={game ? 'image/jpeg' : 'image/png'} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={copy.meta.ogImageAlt} />
+    <meta property="og:image:alt" content={game?.ogImageAlt ?? copy.meta.ogImageAlt} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={meta.title} />
     <meta name="twitter:description" content={meta.description} />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={copy.meta.ogImageAlt} />
+    <meta name="twitter:image:alt" content={game?.ogImageAlt ?? copy.meta.ogImageAlt} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

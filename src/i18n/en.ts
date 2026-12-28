@@ -43,7 +43,7 @@ export const en: Copy = {
       { label: 'Languages', value: 'IT · EN · DE in progress' },
     ],
     intro:
-      'Over 18 years building web software. At Tricentis I have delivered frontend platform improvements for 12+ engineering teams, from architecture and developer tooling to hands-on React and TypeScript features. I use AI coding assistants on real repository work, with tests and code review remaining part of delivery.',
+      'I’ve spent over 18 years building for the web. On a platform shared by 12+ teams, I cut the CI build step for each micro-frontend from 2–3 minutes to about 25 seconds.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Email me', cv: 'Download CV' },
   },
 
@@ -240,17 +240,17 @@ export const en: Copy = {
   projects: [
     {
       name: 'Lumina',
-      kind: 'Game development & web design',
-      description: 'A personal project: a text-based multiplayer fantasy game.',
-      tags: ['Node.js', 'MongoDB', 'Socket.io', 'React', 'Cloudflare'],
+      kind: 'Multiplayer RPG in development',
+      description:
+        'In Lumina you type what you want to do. The map shows how far you can see. The text tells you what happens.',
+      tags: ['React', 'TypeScript', 'Node.js'],
       href: 'https://luminamud.com/',
-      linkLabel: 'Explore Lumina',
+      linkLabel: 'Official game website',
       detail:
-        'Interface design, React client development, Node.js/MongoDB backend and Cloudflare infrastructure.',
-      imageAlt:
-        'Lumina’s public website: a fantasy landscape with gold typography and navigation into the game’s world.',
-      imageSrc: '/lumina-preview.webp',
-      caption: 'The project’s website. The game is in development.',
+        'I design the interface and build the client and server. One challenge is deciding what to show when night falls.',
+      imageAlt: 'The Lumina client with the inn floor plan on the left and the story on the right.',
+      imageSrc: '/lumina/client-locanda.jpg',
+      caption: 'The inn in the alpha client.',
     },
     {
       name: 'Deepfield',

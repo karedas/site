@@ -1,0 +1,22 @@
+---
+import '@/components/projects.css';
+import { getCopy, type Locale } from '@/i18n';
+
+type Props = { locale: Locale };
+const copy = getCopy(Astro.props.locale);
+---
+<dialog id="project-image-preview" class="image-preview" aria-label={copy.imagePreview.title}>
+  <div class="image-preview-toolbar">
+    <button type="button" data-preview-zoom aria-pressed="false" data-zoom-label={copy.imagePreview.zoom} data-fit-label={copy.imagePreview.fit}>{copy.imagePreview.zoom}</button>
+    <form method="dialog"><button type="submit">{copy.imagePreview.close} <span aria-hidden="true">×</span></button></form>
+  </div>
+  <div class="image-preview-viewport" tabindex="0" role="region" aria-label={copy.imagePreview.title}>
+    <img data-preview-image alt="" />
+  </div>
+  <p data-preview-caption class="image-preview-caption"></p>
+</dialog>
+
+<script>
+  import { initImagePreview } from '@/scripts/image-preview';
+  initImagePreview();
+</script>
