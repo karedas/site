@@ -44,7 +44,7 @@ export const it: Copy = {
       { label: 'Lingue', value: 'IT · EN · DE in corso' },
     ],
     intro:
-      'Oltre 18 anni nello sviluppo di software web. In Tricentis ho realizzato miglioramenti alla piattaforma frontend utilizzata da oltre 12 team, dall’architettura agli strumenti per gli sviluppatori fino alle feature React e TypeScript. Utilizzo assistenti AI su attività reali di repository, mantenendo test e code review nel processo di rilascio.',
+      'Da oltre 18 anni sviluppo software per il web. Ho portato da 2–3 minuti a circa 25 secondi la fase di build in CI di ciascun microfrontend, su una piattaforma condivisa da oltre 12 team.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Scrivimi', cv: 'Scarica il CV' },
   },
 
@@ -241,17 +241,18 @@ export const it: Copy = {
   projects: [
     {
       name: 'Lumina',
-      kind: 'Sviluppo di giochi e web design',
-      description: 'Un progetto personale: un gioco fantasy multiplayer basato sul testo.',
-      tags: ['Node.js', 'MongoDB', 'Socket.io', 'React', 'Cloudflare'],
+      kind: 'Gioco di ruolo multiplayer in sviluppo',
+      description:
+        'In Lumina scrivi ciò che vuoi fare. La mappa mostra fin dove riesci a vedere, il testo racconta cosa succede.',
+      tags: ['React', 'TypeScript', 'Node.js'],
       href: 'https://luminamud.com/',
-      linkLabel: 'Esplora Lumina',
+      linkLabel: 'Sito ufficiale del gioco',
       detail:
-        'Design delle interfacce, sviluppo del client React, backend Node.js/MongoDB e infrastruttura Cloudflare.',
+        'Mi occupo del design e dello sviluppo del client e del server. Una delle sfide è decidere cosa mostrare quando cala la notte.',
       imageAlt:
-        'Il sito pubblico di Lumina: un paesaggio fantasy con titoli dorati e la navigazione per esplorare il mondo del gioco.',
-      imageSrc: '/lumina-preview.webp',
-      caption: 'Il sito del progetto. Il gioco è in sviluppo.',
+        'Il client di Lumina con la pianta della locanda a sinistra e il racconto a destra.',
+      imageSrc: '/lumina/client-locanda.jpg',
+      caption: 'La locanda nel client in versione alfa.',
     },
     {
       name: 'Deepfield',

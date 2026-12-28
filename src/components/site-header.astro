@@ -1,7 +1,7 @@
 ---
 import '@/components/site-header.css';
 import LangSwitch from '@/components/lang-switch.astro';
-import { hrefFor, type Locale, type PageKey } from '@/i18n';
+import { getCopy, hrefFor, type Locale, type PageKey } from '@/i18n';
 
 type Props = {
   locale: Locale;
@@ -9,10 +9,16 @@ type Props = {
 };
 
 const { locale, page } = Astro.props;
+const copy = getCopy(locale);
 ---
 <header class="site-header enter">
   <span class="mark" aria-hidden="true"></span>
   <a class="name" href={hrefFor(locale, 'home')}>Andrea Lisi</a>
-  <span class="place mono">Vienna, AT</span>
+  <nav class="sections" aria-label={copy.nav.ariaLabel}>
+    {(['experience', 'projects', 'contact'] as const).map((id) => (
+      <a href={`${page === 'home' ? '' : hrefFor(locale, 'home')}#${id}`}>{copy.sections[id].title}</a>
+    ))}
+    {page !== 'lumina' && <a class="lumina-link" href={hrefFor(locale, 'lumina')}>Lumina</a>}
+  </nav>
   <LangSwitch locale={locale} page={page} />
 </header>

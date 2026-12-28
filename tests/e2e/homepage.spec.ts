@@ -346,6 +346,43 @@ for (const locale of ['en', 'it'] as const) {
     });
   });
 
+  test.describe(`Lumina (${locale})`, () => {
+    const path = hrefFor(locale, 'lumina');
+    test('opens the project, compares the pass and enlarges the client', async ({ page }) => {
+      await page.goto(home);
+      await page.locator('.spotlight').click();
+      await expect(page).toHaveURL(path);
+      await expect(page.locator('h1')).toContainText('Lumina');
+      await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
+        'href',
+        `https://andrea-lisi.com${path}`,
+      );
+      const slider = page.getByRole('slider');
+      await slider.press('Home');
+      await expect(slider).toHaveValue('0');
+      await slider.press('End');
+      await expect(slider).toHaveValue('100');
+      await expect(page.locator('.comparison')).toHaveCSS('--split', '100%');
+      const screen = page.locator('.screens button').first();
+      await screen.click();
+      await expect(page.getByRole('dialog')).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(screen).toBeFocused();
+      const other = locale === 'it' ? 'en' : 'it';
+      await page.locator(`.lang [lang="${other}"]`).click();
+      await expect(page).toHaveURL(hrefFor(other, 'lumina'));
+    });
+
+    test('fits the phone viewport and passes accessibility checks', async ({ page }) => {
+      test.slow();
+      await page.setViewportSize({ width: 360, height: 800 });
+      await auditPage(page, path);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+        360,
+      );
+    });
+  });
+
   test.describe(`the AI deep link (${locale})`, () => {
     test('carries the detailed workflow on its own indexable page', async ({ page }) => {
       await page.goto(ai);

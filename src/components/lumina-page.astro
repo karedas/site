@@ -1,0 +1,94 @@
+---
+import ImagePreview from '@/components/image-preview.astro';
+import SiteFooter from '@/components/site-footer.astro';
+import SiteHeader from '@/components/site-header.astro';
+import { hrefFor, type Locale } from '@/i18n';
+import { lumina } from '@/i18n/lumina';
+import Layout from '@/layouts/layout.astro';
+import '@/components/lumina.css';
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+const story = lumina[locale];
+const it = locale === 'it';
+const scenes = [
+  { src: 'torcia', width: 1600, height: 960 },
+  { src: 'locanda', width: 1600, height: 960 },
+  { src: 'notte-citta', width: 1298, height: 855 },
+];
+---
+<Layout locale={locale} page="lumina">
+  <div class="lumina">
+    <div class="shell"><SiteHeader locale={locale} page="lumina" /></div>
+    <main id="main-content">
+      <section class="realm">
+        <img src="/lumina/xandros.jpg" alt="" width="1860" height="846" fetchpriority="high" />
+        <div class="shell">
+          <p class="status">{story.status}</p>
+          <h1>Lumina <sup>2.0</sup></h1>
+          <p class="lead">{story.lead}</p>
+          <p class="byline">{story.byline}</p>
+          <div class="realm-links">
+            <a href="#valico">{story.explore} <span aria-hidden="true">↓</span></a>
+            <a href="https://luminamud.com/">{story.official} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+      <div class="shell">
+        <section class="pass" id="valico">
+          <div>
+            <h2>{story.heading}</h2>
+            <p>{story.question}</p>
+            <div class="commands">
+              <code>impugna torcia</code>
+              <p>{it ? 'Ora la torcia è nella tua mano. Sei ancora al buio.' : 'You’re holding the torch. It’s still dark.'}</p>
+              <code>accendi torcia</code>
+              <p>{it ? 'La neve ai tuoi piedi si illumina. Riesci a distinguere i primi passi del sentiero.' : 'You light it. The snow at your feet glows and the first few steps of the path come into view.'}</p>
+            </div>
+            <p>{story.implementation}</p>
+          </div>
+          <figure>
+            <div class="comparison">
+              <div class="map-view"><img src="/lumina/client-torcia.jpg" width="1600" height="960" alt={story.torch} /></div>
+              <div class="map-view daylight"><img src="/lumina/client-valico.jpg" width="1600" height="960" alt={story.day} /></div>
+              <span class="time day">{story.day}</span>
+              <span class="time torch">{story.torch}</span>
+              <span class="divider" aria-hidden="true"></span>
+              <input type="range" min="0" max="100" value="43" aria-label={story.slider} aria-describedby="hint" />
+            </div>
+            <figcaption id="hint">{story.hint}</figcaption>
+          </figure>
+        </section>
+        <section class="client">
+          <h2>{story.gallery}</h2>
+          <p>{story.client}</p>
+          <div class="screens">
+            {scenes.map(({src,width,height},i) => (
+              <button type="button" disabled data-preview-open aria-haspopup="dialog" aria-controls="project-image-preview" aria-label={`${story.open} · ${story.scenes[i]}`}>
+                <img src={`/lumina/client-${src}.jpg`} width={width} height={height} alt={story.alts[i]} loading="lazy" />
+                <span>{story.scenes[i]} <span aria-hidden="true">⤢</span></span>
+              </button>
+            ))}
+          </div>
+        </section>
+        <div class="return-links">
+          <a class="text-link" href={hrefFor(locale,'home')+'#projects'}>← {story.back}</a>
+          <a class="text-link" href="https://luminamud.com/">luminamud.com ↗</a>
+        </div>
+      </div>
+    </main>
+    <div class="shell"><SiteFooter locale={locale}/></div>
+    <ImagePreview locale={locale}/>
+  </div>
+</Layout>
+<script>
+  const control = document.querySelector<HTMLInputElement>('.comparison input');
+  if (control) {
+    const update = () => {
+      control.parentElement?.style.setProperty('--split', control.value + '%');
+      control.setAttribute('aria-valuetext', control.value + '%');
+    };
+    control.addEventListener('input', update);
+    update();
+  }
+</script>

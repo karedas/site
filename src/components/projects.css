@@ -35,6 +35,7 @@
 .projects .project-link {
   display: inline-block;
   margin-top: 20px;
+  margin-right: 20px;
 }
 .projects .project-preview {
   min-width: 0;

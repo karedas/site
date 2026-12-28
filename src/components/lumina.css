@@ -1,0 +1,324 @@
+.lumina {
+  --gold: #ffe2a8;
+  --measure: 1152px;
+  --head: #f0f3ff;
+  background: #081424;
+  color: #c4cfe0;
+}
+.lumina .site-header {
+  padding-block: 18px;
+}
+.realm {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(72px, 8vw, 140px) 0 clamp(80px, 10vw, 164px);
+}
+.realm img,
+.realm::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 32%;
+  z-index: -2;
+}
+.realm::after {
+  content: "";
+  background:
+    linear-gradient(to top, #081424, transparent 23%),
+    linear-gradient(90deg, rgba(3, 13, 26, 0.95), rgba(4, 13, 25, 0.67) 37%, transparent 62%);
+  z-index: -1;
+}
+.realm .status {
+  color: var(--gold);
+  font-size: 16px;
+  margin: 0;
+}
+.realm h1 {
+  margin: 12px 0 22px;
+  font:
+    normal clamp(78px, 9vw, 136px) / 0.99 Georgia,
+    serif;
+  letter-spacing: -0.05em;
+  color: var(--gold);
+}
+.realm sup {
+  font-size: 0.32em;
+  vertical-align: top;
+  display: inline-block;
+  margin-top: 0.5em;
+  letter-spacing: 0;
+}
+.realm .lead {
+  color: var(--head);
+  font-size: clamp(21px, 2vw, 27px);
+  line-height: 1.35;
+  margin: 0;
+  max-width: min(48%, 460px);
+  text-wrap: balance;
+}
+.realm .byline {
+  line-height: 1.6;
+  margin: 16px 0 0;
+  max-width: min(46%, 394px);
+  font-size: 17px;
+}
+.realm-links,
+.return-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 26px;
+  margin-top: 32px;
+}
+.realm-links a {
+  color: var(--gold);
+  font-weight: 600;
+  padding-block: 12px;
+}
+.realm-links a:first-child {
+  background: var(--gold);
+  color: #132034;
+  padding: 14px 18px;
+  border-radius: 4px;
+}
+.realm-links span {
+  margin-left: 6px;
+}
+.realm-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lumina h2 {
+  font-size: clamp(34px, 3.8vw, 52px);
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.pass,
+.client {
+  padding: clamp(48px, 6vw, 86px) 0;
+  border-bottom: 1px solid var(--line);
+}
+.pass {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  gap: 8%;
+  align-items: center;
+}
+.pass p,
+.client p {
+  font-size: 18px;
+  line-height: 1.65;
+  max-width: 68ch;
+  margin: 20px 0 0;
+}
+.pass figure {
+  margin: 0;
+  min-width: 0;
+}
+.pass figcaption {
+  color: #b4c1d9;
+  font-size: 14px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+.commands {
+  margin: 28px 0;
+  padding-left: 22px;
+  border-left: 2px solid #ac8b50;
+}
+.commands code {
+  color: var(--gold);
+  font: 500 16px var(--font-mono);
+}
+.commands code::before {
+  content: "> ";
+  color: #d6ae6e;
+}
+.commands p {
+  font-size: 16px;
+  margin: 4px 0 16px;
+}
+.comparison {
+  --split: 43%;
+  position: relative;
+  aspect-ratio: 735 / 830;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #03070b;
+}
+.comparison:focus-within {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.map-view,
+.comparison input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+/* Both screenshots share a 735px map at the left of the 1600px client. */
+.map-view img {
+  display: block;
+  width: calc(1600 / 735 * 100%);
+  height: auto;
+  max-width: none;
+  transform: translateY(-8%);
+}
+.daylight {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+.time {
+  position: absolute;
+  top: 14px;
+  background: #06101eeb;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+.time.day {
+  left: 14px;
+}
+.time.torch {
+  right: 14px;
+}
+.divider {
+  position: absolute;
+  left: var(--split);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #ffe2a8;
+  box-shadow: 0 0 8px #0009;
+}
+.divider::after {
+  content: "↔";
+  position: absolute;
+  top: 65%;
+  left: 1px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 24px;
+  line-height: 1;
+  background: var(--gold);
+  color: #081424;
+  box-shadow: 0 2px 8px #0008;
+}
+.comparison input {
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.screens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 26px;
+  margin-top: 34px;
+}
+.screens button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+  text-align: left;
+  color: var(--gold);
+  font: inherit;
+}
+.screens button:first-child {
+  grid-column: 1 / -1;
+}
+.screens img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 12px;
+  border: 1px solid #354354;
+  border-radius: 4px;
+}
+.screens button:not(:first-child) img {
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+}
+.screens button:hover img {
+  border-color: var(--gold);
+}
+.return-links {
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+@media (max-width: 940px) {
+  .realm img {
+    object-position: 40% 30%;
+  }
+  .pass {
+    gap: 5%;
+  }
+  .pass p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 740px) {
+  .realm {
+    padding: clamp(185px, 48vw, 290px) 0 40px;
+  }
+  .realm img {
+    height: clamp(270px, 75vw, 430px);
+    object-position: 65% top;
+  }
+  .realm::after {
+    background: linear-gradient(to bottom, transparent 12%, #081424 43%);
+  }
+  .realm .lead,
+  .realm .byline {
+    max-width: 32rem;
+  }
+  .realm h1 {
+    font-size: clamp(58px, 16vw, 95px);
+  }
+  .realm-links {
+    margin-top: 22px;
+    gap: 6px 20px;
+  }
+  .realm-links a {
+    font-size: 15px;
+  }
+  .pass,
+  .screens {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .pass {
+    border-top: 1px solid var(--line);
+  }
+  .pass figure {
+    width: 100%;
+    max-width: 500px;
+    justify-self: center;
+  }
+  .client p {
+    font-size: 16px;
+  }
+  .time {
+    font-size: 12px;
+  }
+}
+@media (scripting: none) {
+  .comparison input,
+  .divider,
+  #hint {
+    display: none;
+  }
+  .screens button:disabled {
+    cursor: default;
+  }
+}

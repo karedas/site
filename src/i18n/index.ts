@@ -17,9 +17,9 @@ export function getCopy(locale: Locale): Copy {
 }
 
 /** The pages that exist in every locale. */
-export type PageKey = 'home' | 'ai';
+export type PageKey = 'home' | 'ai' | 'lumina';
 
-const PATHS: Record<PageKey, string> = { home: '/', ai: '/ai' };
+const PATHS: Record<PageKey, string> = { home: '/', ai: '/ai', lumina: '/lumina/' };
 
 export function hrefFor(locale: Locale, page: PageKey): string {
   const path = PATHS[page];

@@ -9,7 +9,7 @@ import Projects from '@/components/projects.astro';
 import SiteFooter from '@/components/site-footer.astro';
 import SiteHeader from '@/components/site-header.astro';
 import Work from '@/components/work.astro';
-import type { Locale } from '@/i18n';
+import { hrefFor, type Locale } from '@/i18n';
 import Layout from '@/layouts/layout.astro';
 
 type Props = {
@@ -24,6 +24,11 @@ const { locale } = Astro.props;
     <SiteHeader locale={locale} page="home" />
     <main id="main-content">
       <Hero locale={locale} />
+      <a class="spotlight" href={hrefFor(locale, 'lumina')}>
+        <span class="spot-title">Lumina <small>2.0</small></span>
+        <span>{locale === 'it' ? 'Dietro le quinte del mio gioco di ruolo online' : 'Behind the scenes of my online role-playing game'}</span>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+      </a>
       <Work locale={locale} />
       <Projects locale={locale} />
       <Focus locale={locale} />
@@ -34,3 +39,27 @@ const { locale } = Astro.props;
     <SiteFooter locale={locale} />
   </div>
 </Layout>
+
+<style>
+  .spotlight {
+    position:relative;
+    display:grid;
+    gap:10px;
+    align-content:center;
+    padding:30px clamp(22px,4vw,46px);
+    min-height:178px;
+    background:linear-gradient(90deg, #04111ff7 0%, #04111f99 40%, transparent 70%),url('/lumina/xandros.jpg') center 38% / cover;
+    color:#e4e9f2;
+    border-radius:6px;
+    box-shadow:inset 0 0 0 1px #e3c18d42;
+  }
+  .spotlight:hover {box-shadow:inset 0 0 0 1px #f4d296}
+  .spot-title {font:normal clamp(38px,5vw,54px)/1 Georgia,serif; color:#ffe3a8}
+  .spot-title small {font-size:.44em;vertical-align:super}
+  .spotlight span {max-width:50%}
+  .spotlight svg {position:absolute;right:4%;bottom:18%;color:white;filter:drop-shadow(0 1px 3px black)}
+  @media(max-width:600px){
+    .spotlight {background-position:45% 28%;font-size:14px;min-height:196px}
+    .spotlight span {max-width:59%}
+  }
+</style>
