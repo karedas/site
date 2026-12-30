@@ -113,7 +113,7 @@ describe('the work history', () => {
       expect(role).toContain(term);
     }
     expect(role).not.toMatch(/Playwright|Okta|OpenTelemetry/);
-    expect(cvIt.skills).toHaveLength(12);
+    expect(cvIt.skills).toHaveLength(8);
     const skills = cvIt.skills.flat().join(' ');
     for (const term of ['Zustand', 'ADR', 'Nx', 'Vite', 'Webpack', 'Adobe', 'Figma', 'MCP']) {
       expect(skills).toContain(term);
@@ -127,6 +127,24 @@ describe('the work history', () => {
     expect(cvIt.jobs[0]?.context).toBe(getCopy('it').work[0]?.context);
     expect(cvIt.jobs[0]?.dates).toBe('2023 - oggi');
     expect(cvIt.jobs[0]?.bullet_labels).toHaveLength(cvIt.jobs[0]?.bullets.length ?? 0);
+  });
+
+  it('leads with product work and scopes API ownership to the frontend', () => {
+    for (const locale of LOCALES) {
+      const copy = getCopy(locale);
+      const cv = locale === 'en' ? cvEn : cvIt;
+      for (const summary of [copy.hero.eyebrow, cv.subtitle]) {
+        expect(summary).toMatch(/^React .*TypeScript/);
+      }
+      for (const product of [copy.work[0]?.paragraphs[0], cv.jobs[0]?.bullets[0]]) {
+        expect(product).toMatch(/API Playground frontend|frontend di API Playground/);
+        expect(product).toMatch(/API Connections frontend|frontend di API Connections/);
+      }
+      for (const forestry of [copy.work[1]?.paragraphs[0], cv.jobs[1]?.bullets[0]]) {
+        expect(forestry).toContain('Forestry');
+        expect(forestry).toContain('GraphQL');
+      }
+    }
   });
 
   it('marks exactly one role as current, and it is the first', () => {

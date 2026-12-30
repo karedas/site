@@ -114,12 +114,12 @@ def build(output, locale="it"):
     doc.text("Andrea Lisi", size=17, leading=21, bold=True)
     doc.section("Competenze tecniche" if locale == "it" else "Technical skills")
     for title, skills in data["skills"]:
-        doc.text(escape(title), bold=True, size=10.5, leading=13,
+        doc.text(escape(title), bold=True, size=10.5, leading=16,
                  color=PURPLE if title in ("Design e UI engineering", "Design & UI engineering") else INK)
         # Keep each skill together: wrap between entries, not within a tool name.
         skill_text = " | ".join(escape(item.strip()).replace(" ", "&nbsp;")
                                 for item in skills.split("|"))
-        doc.text(skill_text, size=10.5, leading=13.5, color=MUTED, gap=6)
+        doc.text(skill_text, size=10.5, leading=16, color=MUTED, gap=11)
 
     doc.section("Progetti personali" if locale == "it" else "Personal projects")
     for project in data["projects"]:
@@ -127,11 +127,11 @@ def build(output, locale="it"):
         if project.get("url"):
             label = f'<link href="{project["url"]}" color="#007662">{label}</link>'
         doc.text(f'<b>{escape(project["name"])}</b> | {label}',
-                 size=10.5, leading=14)
-        doc.text(escape(project["body"]), size=10.5, leading=13.5, gap=5)
+                 size=10.5, leading=16)
+        doc.text(escape(project["body"]), size=10.5, leading=16, gap=10)
     doc.section("Formazione e lingue" if locale == "it" else "Education & languages")
     for title, body in data["education"]:
-        doc.text(f'<b>{escape(title)}</b> - {escape(body)}', size=10.5, leading=13.5, gap=5)
+        doc.text(f'<b>{escape(title)}</b> - {escape(body)}', size=10.5, leading=16, gap=8)
     doc.text(escape(data["languages"]), size=10.5, leading=13.5)
     print(f"Page 2 content ends at {doc.y:.1f} pt (minimum 43)")
     doc.c.save()
