@@ -5,9 +5,9 @@ export const en: Copy = {
   langName: 'EN',
 
   meta: {
-    title: 'Andrea Lisi · Senior Software Engineer · Frontend Platform',
+    title: 'Andrea Lisi · Senior Software Engineer · React & TypeScript',
     description:
-      'Senior Software Engineer in Vienna. React, TypeScript, frontend architecture, product delivery and AI-assisted engineering across 12+ teams.',
+      'Senior Software Engineer in Vienna. I build React and TypeScript products, from map-based forestry tools to a frontend platform shared by 12+ teams.',
     ogImageAlt: 'Andrea Lisi, Senior Software Engineer in Vienna',
   },
   aiMeta: {
@@ -36,14 +36,14 @@ export const en: Copy = {
   hero: {
     greeting: 'Ciao. My name is',
     tagline: 'Senior Software Engineer.',
-    eyebrow: 'React & TypeScript · Frontend architecture · AI-assisted engineering',
+    eyebrow: 'React & TypeScript · Product engineering · Frontend architecture',
     stats: [
       { label: 'Based in', value: 'Vienna, Austria' },
       { label: 'Working', value: 'Remote or hybrid', tone: 'now' },
       { label: 'Languages', value: 'IT · EN · DE in progress' },
     ],
     intro:
-      'I’ve spent over 18 years building for the web. On a platform shared by 12+ teams, I cut the CI build step for each micro-frontend from 2–3 minutes to about 25 seconds.',
+      'I’ve spent 18+ years building for the web, from a map-based app for managing trees and planting sites to API testing tools. Today I also work on a frontend platform shared by 12+ teams.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Email me', cv: 'Download CV' },
   },
 
@@ -180,15 +180,15 @@ export const en: Copy = {
       place: 'VIENNA, AT',
       title: 'Senior Software Engineer',
       company: 'Tricentis',
-      specialization: 'Frontend Platform, Governance & Design Systems',
+      specialization: 'Product engineering, frontend architecture & design systems',
       context: 'Experience across Tosca Cloud, Tosca Road and qTest',
       tags: ['React', 'TypeScript', 'Micro-frontends', '16 projects', '12+ teams', 'Quality gates'],
       current: true,
       paragraphs: [
+        '<b>Product development.</b> I built the API Playground frontend from scratch, working with designers and backend engineers to define UI requirements and validation rules. I designed and built the API Connections frontend independently in two weeks.',
         '<b>Platform and technical direction.</b> Proposed architectural changes for review by the product architect within a React and TypeScript monorepo shared by 16 projects and over 12 teams on Tosca Cloud. Defined shared standards and migration roadmaps, advised engineers daily and presented weekly Frontend Tech Talks.',
-        '<b>Build and runtime performance.</b> Designed and implemented the migrations from Webpack to Vite and Jest to Vitest. The CI build step for each micro-frontend went from 2–3 minutes to about 25 seconds, and combined build artifacts shrank by over 70%. Optimized service initialization and asset loading.',
+        '<b>CI build.</b> The CI build step for each micro-frontend took 2–3 minutes. I designed and implemented the move from Webpack to Vite and from Jest to Vitest. The same step now takes about 25 seconds, and combined build artifacts are over 70% smaller. I also optimized service initialization and asset loading.',
         '<b>Shared architecture and design systems.</b> Migrated all 18 micro-frontends to a new major design system release, adding dark mode, compatible theme providers and automated deprecation checks. Developed a shared runtime authentication client and integrated it into about half of the micro-frontends.',
-        '<b>Product development.</b> Built the API Playground frontend from scratch with designers and backend engineers, defining UI requirements and validation rules. Independently designed and implemented the API Connections frontend in two weeks.',
         '<b>Developer experience.</b> Designed CI/CD workflows, merge queues and automated checks to reduce repetitive work for product teams. Built deployment dashboards and code generation tools, introduced pnpm on Tosca Cloud and integrated AI-assisted code review.',
       ],
     },
@@ -200,9 +200,9 @@ export const en: Copy = {
       context: 'E-commerce platform for tree planting',
       tags: ['React', 'Vue', 'GraphQL', 'Storefront migration'],
       paragraphs: [
+        '<b>Forestry.</b> Managing trees, species and planting sites meant bringing records, GPS maps and photos into one interface while respecting user permissions. As the sole frontend engineer, I chose React and designed the application from scratch. I integrated federated GraphQL APIs and photos stored in Amazon S3 into the workflows for viewing and editing records.',
         'Contributed to the migration of the e-commerce storefront from a PHP monolith through Vue to React, integrating microservices and working on the Node.js/GraphQL BFF with backend engineers.',
         'Developed customer-facing features and campaign pages with the design and design system teams.',
-        '<b>Forestry.</b> Designed and built the core forestry management application in React as the sole frontend engineer, owning frontend architecture and technology choices. Integrated federated GraphQL APIs, GPS maps, Amazon S3 media, permissions and complex CRUD workflows for managing trees, species and planting locations.',
       ],
     },
     {

@@ -6,9 +6,9 @@ export const it: Copy = {
   langName: 'IT',
 
   meta: {
-    title: 'Andrea Lisi · Senior Software Engineer · Frontend Platform',
+    title: 'Andrea Lisi · Senior Software Engineer · React & TypeScript',
     description:
-      'Senior Software Engineer a Vienna. React, TypeScript, architettura frontend, sviluppo prodotto e AI nello sviluppo per oltre 12 team.',
+      'Senior Software Engineer a Vienna. React e TypeScript per applicazioni con mappe GPS, strumenti di test per API e una piattaforma per oltre 12 team.',
     ogImageAlt: 'Andrea Lisi, Senior Software Engineer a Vienna',
   },
   aiMeta: {
@@ -37,14 +37,14 @@ export const it: Copy = {
   hero: {
     greeting: 'Ciao. Mi chiamo',
     tagline: 'Senior Software Engineer.',
-    eyebrow: 'React e TypeScript · Architettura frontend · Sviluppo assistito da AI',
+    eyebrow: 'React e TypeScript · Sviluppo prodotto · Architettura frontend',
     stats: [
       { label: 'Dove vivo', value: 'Vienna, Austria' },
       { label: 'Come lavoro', value: 'Remoto o ibrido', tone: 'now' },
       { label: 'Lingue', value: 'IT · EN · DE in corso' },
     ],
     intro:
-      'Da oltre 18 anni sviluppo software per il web. Ho portato da 2–3 minuti a circa 25 secondi la fase di build in CI di ciascun microfrontend, su una piattaforma condivisa da oltre 12 team.',
+      'Sviluppo per il web da oltre 18 anni. Ho creato interfacce per gestire piantagioni e testare API. Oggi lavoro anche sulla piattaforma frontend condivisa da oltre 12 team.',
     buttons: { github: 'GitHub', linkedin: 'LinkedIn', email: 'Scrivimi', cv: 'Scarica il CV' },
   },
 
@@ -181,15 +181,15 @@ export const it: Copy = {
       place: 'VIENNA, AT',
       title: 'Senior Software Engineer',
       company: 'Tricentis',
-      specialization: 'Piattaforma frontend, governance e design system',
+      specialization: 'Sviluppo prodotto, architettura frontend e design system',
       context: 'Esperienza su Tosca Cloud, Tosca Road e qTest',
       tags: ['React', 'TypeScript', 'Microfrontend', '16 progetti', '12+ team', 'Quality gates'],
       current: true,
       paragraphs: [
+        '<b>Sviluppo prodotto.</b> Ho sviluppato da zero il frontend di API Playground, definendo i requisiti dell’interfaccia e le regole di validazione con designer e sviluppatori backend. Ho progettato e realizzato in autonomia il frontend di API Connections in due settimane.',
         '<b>Piattaforma e direzione tecnica.</b> Proposte architetturali sottoposte alla revisione dell’architetto del prodotto nella monorepo React e TypeScript di Tosca Cloud, condivisa da 16 progetti e oltre 12 team. Definizione di standard e roadmap di migrazione, affiancamento quotidiano agli sviluppatori e presentazioni settimanali nei Frontend Tech Talk.',
-        '<b>Performance di build e runtime.</b> Progettazione e implementazione delle migrazioni da Webpack a Vite e da Jest a Vitest. Lo step di build in CI per ogni microfrontend è passato da 2–3 minuti a circa 25 secondi e gli artefatti complessivi si sono ridotti di oltre il 70%. Ottimizzazione dell’inizializzazione dei servizi e del caricamento degli asset.',
+        '<b>Build in CI.</b> Lo step di build in CI per ogni microfrontend richiedeva 2–3 minuti. Ho progettato e realizzato la migrazione da Webpack a Vite e da Jest a Vitest. Ora lo stesso step dura circa 25 secondi e le dimensioni degli artefatti complessivi si sono ridotte di oltre il 70%. Ho anche ottimizzato l’inizializzazione dei servizi e il caricamento degli asset.',
         '<b>Architettura condivisa e design system.</b> Migrazione di tutti i 18 microfrontend a una nuova major del design system, con modalità scura, provider compatibili tra versioni dei temi e controlli automatici sulle deprecazioni. Sviluppo di un client di autenticazione runtime condiviso, integrato in circa metà dei microfrontend.',
-        '<b>Sviluppo di prodotto.</b> Realizzazione da zero del frontend di API Playground con designer e sviluppatori backend, definendo requisiti dell’interfaccia e regole di validazione. Progettazione e implementazione in autonomia del frontend di API Connections in due settimane.',
         '<b>Developer experience.</b> Progettazione di pipeline CI/CD, merge queue e controlli automatici per ridurre il lavoro ripetitivo dei team. Sviluppo di dashboard dei deployment e strumenti di generazione del codice, introduzione di pnpm su Tosca Cloud e integrazione della code review assistita da AI.',
       ],
     },
@@ -201,9 +201,9 @@ export const it: Copy = {
       context: 'Piattaforma e-commerce per piantare alberi',
       tags: ['React', 'Vue', 'GraphQL', 'Migrazione storefront'],
       paragraphs: [
+        '<b>Forestry.</b> Per gestire alberi, specie e luoghi di impianto servivano dati, mappe GPS e immagini nella stessa interfaccia, con permessi diversi per utente. Come unico sviluppatore frontend ho scelto React e progettato l’applicazione da zero. Ho integrato le API GraphQL federate e le immagini su Amazon S3 nei flussi di consultazione e modifica.',
         'Contributo alla migrazione dello storefront dal monolite PHP a Vue e poi React, con integrazione dei microservizi e lavoro sul BFF Node.js/GraphQL insieme al team backend.',
         'Sviluppo di funzionalità per i clienti e pagine per le campagne con i team di design e design system.',
-        '<b>Forestry.</b> Progettazione e sviluppo da zero dell’applicazione centrale per le operazioni forestali come unico frontend engineer, con scelta di architettura e tecnologie. Integrazione di API GraphQL federate, mappe GPS, immagini su Amazon S3, permessi e operazioni CRUD per la gestione di alberi, specie e luoghi di impianto.',
       ],
     },
     {

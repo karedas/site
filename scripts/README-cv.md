@@ -21,7 +21,7 @@ e competenze sono a 10,5 pt, recapiti a 9 pt. Solo la nota privacy è più picco
 
 Dopo ogni modifica, renderizzare e controllare visivamente entrambe le pagine,
 verificare il testo estratto e i collegamenti. I test sui contenuti del sito verificano
-anche titolo, perimetro Tricentis, dodici gruppi di competenze e descrizioni dei progetti.
+anche titolo, perimetro Tricentis, otto gruppi di competenze e descrizioni dei progetti.
 
 Il controllo automatico di entrambe le versioni richiede `pypdf` e `pdfplumber`:
 

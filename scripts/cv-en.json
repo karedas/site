@@ -1,9 +1,9 @@
 {
   "name": "Andrea Lisi",
   "title": "Senior Software Engineer",
-  "subtitle": "React & TypeScript | Frontend architecture | AI-assisted engineering",
+  "subtitle": "React & TypeScript | Product engineering | Frontend architecture | Developer experience",
   "location": "Vienna, Austria | Remote or hybrid",
-  "profile": "Senior Software Engineer with 18+ years in web development. Hands-on React and TypeScript product delivery, frontend architecture and developer tooling across 12+ teams. Experienced with Claude Code, Cursor and Codex in repository-aware workflows, validating AI-generated changes with tests and code review.",
+  "profile": "I’ve spent 18+ years building web applications. My React and TypeScript work spans API testing tools and a forestry application that connects GPS maps with planting records. I also design frontend architecture and developer tools for 12+ teams.",
   "jobs": [
     {
       "role": "Senior Software Engineer",
@@ -12,18 +12,18 @@
       "location": "Vienna, Austria",
       "dates": "2023 - present",
       "bullet_labels": [
-        "Technical direction",
+        "Product engineering",
+        "Frontend architecture",
         "Build performance",
         "Design systems",
-        "Product development",
         "Developer experience"
       ],
       "bullets": [
-        "Defined shared standards and migration roadmaps for 12+ teams on Tosca Cloud, working with the product architect; reviewed cross-team changes and mentored engineers daily.",
-        "Designed and implemented the Webpack-to-Vite and Jest-to-Vitest migrations. Per-micro-frontend CI build steps fell from 2–3 minutes to about 25 seconds; combined build artifacts shrank by over 70%.",
+        "Built the API Playground frontend from scratch, defining UI requirements and validation rules with designers and backend engineers. Independently designed and built the API Connections frontend in two weeks.",
+        "Defined standards and migration plans with the product architect for 16 projects in the Tosca Cloud monorepo. Mentored engineers and built a shared Axios authentication client adopted by about half of the micro-frontends.",
+        "Migrated builds from Webpack to Vite and tests from Jest to Vitest. The CI build step for each micro-frontend fell from 2–3 minutes to about 25 seconds. Combined build artifacts shrank by over 70%.",
         "Migrated 18 micro-frontends to a new design system major release, adding dark mode, compatible theme providers and automated deprecation checks.",
-        "Built API Playground from scratch and independently delivered API Connections in two weeks. Developed a shared Axios authentication runtime, integrated into about half of the micro-frontends.",
-        "Designed CI/CD pipelines, merge queues and deployment dashboards. Introduced pnpm and AI-assisted review; used Claude Code, Cursor and Codex on repository tasks, validating generated changes with tests."
+        "Designed CI/CD pipelines, merge queues and deployment dashboards. Introduced pnpm and AI-assisted code review."
       ]
     },
     {
@@ -32,8 +32,8 @@
       "location": "Florence, Italy",
       "dates": "2019 - 2023",
       "bullets": [
-        "Contributed to the migration from a PHP monolith through Vue to React, integrating microservices and the Node.js/GraphQL BFF.",
-        "Built Forestry from scratch as the sole frontend engineer, owning architecture and technology choices. Integrated federated GraphQL, GPS maps, Amazon S3 media, permissions and CRUD workflows."
+        "Designed and built Forestry in React as the sole frontend engineer. Integrated federated GraphQL, GPS maps, Amazon S3 photos and access controls so users could manage trees, species and planting sites.",
+        "Contributed to the migration from a PHP monolith through Vue to React, integrating microservices and the Node.js/GraphQL BFF."
       ]
     },
     {
@@ -58,49 +58,36 @@
   ],
   "skills": [
     [
-      "Web development",
-      "TypeScript | JavaScript | HTML | Modern CSS | DOM & Web APIs | Responsive UI | Canvas | SVG | PixiJS/WebGL"
-    ],
-    [
-      "Frontend systems & architecture",
-      "React | Vue | Zustand | Redux Toolkit | TanStack Query | MUI | Micro-frontends | Shared libraries | Module boundaries | RFC | ADR"
+      "Frontend & state management",
+      "React | TypeScript | JavaScript | Vue | Zustand | Redux Toolkit | TanStack Query | MUI | HTML | CSS"
     ],
     [
       "Data & APIs",
-      "GraphQL/Apollo | REST | WebSockets/Socket.io | Node.js | MongoDB | PostgreSQL | MySQL"
+      "GraphQL / Apollo | REST | WebSockets | Node.js | MongoDB | PostgreSQL | MySQL | Amazon S3"
     ],
     [
-      "Integrations & observability",
-      "Frontend integration after Okta login | JWT | HTTP interceptors | OpenTelemetry"
-    ],
-    [
-      "Monorepos & package management",
-      "Nx | Turborepo | pnpm workspaces | Governance & dependencies"
-    ],
-    ["Build & bundling", "Vite | Webpack | Build caching | Build performance"],
-    [
-      "Testing & code quality",
-      "Vitest | Jest | Testing Library | Playwright | Storybook | ESLint | Biome | Oxlint | Prettier"
-    ],
-    [
-      "Delivery & repository operations",
-      "Git | GitHub | Repository administration | GitHub Actions | Azure Pipelines | CI/CD | Quality gates"
-    ],
-    [
-      "Performance & accessibility",
-      "Core Web Vitals | Lighthouse | Code splitting | Bundle analysis | Browser and CDN caching | WCAG/ARIA | Keyboard navigation"
+      "Architecture & integrations",
+      "Micro-frontends | Shared libraries | RFC | ADR | JWT | Frontend integration after Okta login | OpenTelemetry"
     ],
     [
       "Design & UI engineering",
-      "Graphic design | Visual identities | Figma | Adobe Creative Cloud | Design systems | Design tokens | Pixel-accurate implementation"
+      "Design systems | Figma | Adobe Creative Cloud | Storybook | WCAG / ARIA | Canvas | SVG | PixiJS / WebGL"
+    ],
+    [
+      "Monorepos & performance",
+      "Nx | Turborepo | pnpm workspaces | Vite | Webpack | Code splitting | Core Web Vitals | Lighthouse"
+    ],
+    [
+      "Testing & code quality",
+      "Vitest | Jest | Testing Library | Playwright | ESLint | Biome | Oxlint | Prettier"
+    ],
+    [
+      "CI/CD & infrastructure",
+      "Git | GitHub Actions | Azure Pipelines | Quality gates | Linux | Cloudflare"
     ],
     [
       "AI-assisted development",
-      "Codex | Claude Code | Cursor | GitHub Copilot | MCP-based tooling | Tool evaluation | Repository context and rules | Review and tests"
-    ],
-    [
-      "Platforms & infrastructure",
-      "Linux | Web and mail server administration | Cloudflare | Amazon S3 | Networking | Firewalls | Windows Restart Manager API"
+      "Codex | Claude Code | Cursor | GitHub Copilot | MCP tools | Validation with tests and code review"
     ]
   ],
   "projects": [
